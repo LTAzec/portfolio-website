@@ -70,10 +70,10 @@
     "viewAll": "Bekijk alle projecten"
   },
   "home": {
-    "ctaEyebrow": "Open voor werk",
-    "ctaTitle": "Een project in gedachten? '{'Laten we praten.'}'",
-    "ctaSubtitle": "De studio neemt een klein aantal projecten per jaar aan. Stuur een briefing door, dan kijken we of het een goede match is.",
-    "ctaPrimary": "Neem contact op",
+    "ctaEyebrow": "Een vraag of project",
+    "ctaTitle": "Vertel me waar je '{'op vastloopt.'}'",
+    "ctaSubtitle": "Voor websites, automatisaties, AI en tools op maat. Stuur een kort bericht; bellen hoeft niet.",
+    "ctaPrimary": "Vertel over je project",
     "ctaSecondary": "Bekijk alle projecten"
   },
   "projectsPage": {
@@ -93,16 +93,51 @@
   },
   "contactPage": {
     "metaTitle": "Contact",
-    "metaDescription": "Neem contact op met AZEC Digital — projecten, samenwerkingen, kansen.",
+    "metaDescription": "Vertel AZEC Digital waar je op vastloopt. Voor websites, automatisaties, AI en tools op maat.",
     "headerEyebrow": "Contact",
-    "headerTitle": "'{'Laten we'}' iets bouwen.",
-    "headerSubtitle": "Open voor projecten, samenwerkingen en kansen. De snelste manier om een gesprek te starten is e-mail.",
-    "status": "Status",
-    "availability": "Momenteel beschikbaar voor nieuwe projecten, samenwerkingen en kansen.",
+    "headerTitle": "Vertel me waar je '{'op vastloopt.'}'",
+    "headerSubtitle": "Een website die beter kan, werk dat je te vaak met de hand doet of een idee voor AI? Beschrijf het in een paar zinnen. Je hoeft nog niet te weten wat de oplossing is.",
+    "status": "Rechtstreeks contact",
+    "availability": "Ik ben Yannis, de maker achter AZEC Digital. Stuur me gerust meteen een mail als je liever geen formulier invult.",
     "basedIn": "Gevestigd in",
-    "remote": "Remote",
-    "footerNote": "Voor de meeste vragen is e-mail het snelst.",
-    "est": "Sinds {year}"
+    "remote": "Ook op afstand",
+    "footerNote": "Een eerste vraag mag kort zijn.",
+    "est": "Sinds {year}",
+    "inquiryTitle": "Waar kan ik mee helpen?",
+    "topics": {
+      "website": {
+        "label": "Website",
+        "example": "Een nieuwe site of je huidige site verbeteren."
+      },
+      "automation": {
+        "label": "Automatisatie",
+        "example": "Minder dubbel werk of gegevens overtypen."
+      },
+      "ai": {
+        "label": "AI of een tool op maat",
+        "example": "Bijvoorbeeld sneller antwoorden vinden in je documenten."
+      },
+      "other": {
+        "label": "Iets anders of nog niet zeker",
+        "example": "Vertel wat je beter wilt laten werken."
+      }
+    },
+    "form": {
+      "legend": "Waar gaat je vraag over?",
+      "name": "Je naam",
+      "company": "Bedrijf",
+      "optional": "optioneel",
+      "details": "Wat wil je verbeteren of maken?",
+      "placeholder": "Bijvoorbeeld: wij typen elke aanvraag uit onze mailbox zelf over in Excel.",
+      "hint": "Er wordt hier niets verstuurd. Je mailapp opent met je bericht klaar; jij verstuurt het zelf.",
+      "open": "Open in mijn mailapp",
+      "copy": "Kopieer bericht",
+      "copied": "Bericht gekopieerd. Plak het in een mail aan het e-mailadres op deze pagina.",
+      "copyError": "Kopiëren lukte niet. Selecteer de tekst hieronder en plak die in een mail.",
+      "opened": "Verstuur je bericht vanuit je mailapp. Opent die niet? Kopieer dan je bericht.",
+      "missing": "Kies een onderwerp en vul je naam en vraag in.",
+      "subject": "Vraag voor AZEC Digital"
+    }
   },
   "aboutPage": {
     "metaTitle": "Over",

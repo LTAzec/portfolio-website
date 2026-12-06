@@ -34,7 +34,7 @@ export default async function Home({
         eyebrow={t("ctaEyebrow")}
         title={t("ctaTitle")}
         subtitle={t("ctaSubtitle")}
-        primary={{ label: t("ctaPrimary"), href: "/contact" }}
+        primary={{ label: t("ctaPrimary"), href: locale === "nl" ? "/nl/contact" : "/contact" }}
         secondary={{ label: t("ctaSecondary"), href: "/projects" }}
       />
     </>

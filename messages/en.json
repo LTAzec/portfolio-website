@@ -70,10 +70,10 @@
     "viewAll": "View all projects"
   },
   "home": {
-    "ctaEyebrow": "Open for work",
-    "ctaTitle": "Have a project in mind? '{'Let''s talk.'}'",
-    "ctaSubtitle": "The studio takes on a small number of projects per year. Get in touch with a brief and we'll see if there's a good fit.",
-    "ctaPrimary": "Get in touch",
+    "ctaEyebrow": "A question or a project",
+    "ctaTitle": "Tell me '{'what you want to improve.'}'",
+    "ctaSubtitle": "Websites, automation, AI and custom tools. Send a quick message; no call needed.",
+    "ctaPrimary": "Tell me about your project",
     "ctaSecondary": "See all projects"
   },
   "projectsPage": {
@@ -93,16 +93,51 @@
   },
   "contactPage": {
     "metaTitle": "Contact",
-    "metaDescription": "Get in touch with AZEC Digital — projects, collaborations, opportunities.",
+    "metaDescription": "Tell AZEC Digital what you want to improve. Websites, automation, AI and custom tools.",
     "headerEyebrow": "Contact",
-    "headerTitle": "'{'Let''s'}' build something.",
-    "headerSubtitle": "Open for projects, collaborations and opportunities. The fastest way to start a conversation is email.",
-    "status": "Status",
-    "availability": "Currently available for new projects, collaborations and opportunities.",
+    "headerTitle": "Tell me '{'what you want to improve.'}'",
+    "headerSubtitle": "A website that could work better, a task you keep doing by hand or an idea for AI? A few sentences are enough. You don’t need to know the solution yet.",
+    "status": "Get in touch directly",
+    "availability": "I’m Yannis, the person behind AZEC Digital. Feel free to email me directly if you’d rather skip the form.",
     "basedIn": "Based in",
-    "remote": "Remote",
-    "footerNote": "For most enquiries, email is fastest.",
-    "est": "Est. {year}"
+    "remote": "Available remotely",
+    "footerNote": "A first message can be short.",
+    "est": "Est. {year}",
+    "inquiryTitle": "What can I help with?",
+    "topics": {
+      "website": {
+        "label": "Website",
+        "example": "A new site or improvements to an existing one."
+      },
+      "automation": {
+        "label": "Automation",
+        "example": "Less duplicate work or manual data entry."
+      },
+      "ai": {
+        "label": "AI or a custom tool",
+        "example": "For example, find answers in your documents faster."
+      },
+      "other": {
+        "label": "Something else or not sure yet",
+        "example": "Tell me what you’d like to work better."
+      }
+    },
+    "form": {
+      "legend": "What’s your project about?",
+      "name": "Your name",
+      "company": "Company",
+      "optional": "optional",
+      "details": "What are you trying to improve or build?",
+      "placeholder": "For example: we manually copy every enquiry from our inbox into Excel.",
+      "hint": "Nothing is sent from this page. Your email app opens with a draft for you to send.",
+      "open": "Open in my email app",
+      "copy": "Copy message",
+      "copied": "Message copied. Paste it into an email to the address on this page.",
+      "copyError": "Couldn’t copy automatically. Select the text below and paste it into an email.",
+      "opened": "Send your message from your email app. If it didn’t open, copy the message instead.",
+      "missing": "Choose a topic and enter your name and message.",
+      "subject": "Enquiry for AZEC Digital"
+    }
   },
   "aboutPage": {
     "metaTitle": "About",

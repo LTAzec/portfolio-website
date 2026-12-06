@@ -4,6 +4,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Container } from "@/components/layout/Container";
 import { ContactCard } from "@/components/ui/ContactCard";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { ProjectInquiry, type InquiryCopy } from "@/components/sections/ProjectInquiry";
 import { site, socials } from "@/data/site";
 
 export async function generateMetadata({
@@ -54,8 +55,8 @@ function iconFor(name: string) {
 
 function valueFor(label: string, defaultHref: string) {
   if (label === "Email") return site.email;
-  if (label === "GitHub") return "github.com/yannisbertels";
-  if (label === "LinkedIn") return "linkedin.com/in/yannisbertels";
+  if (label === "GitHub") return "github.com/LTAzec";
+  if (label === "LinkedIn") return "linkedin.com/in/yannis-bertels-389b82334";
   return defaultHref;
 }
 
@@ -67,6 +68,14 @@ export default async function ContactPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("contactPage");
+  const topics = (["website", "automation", "ai", "other"] as const).map((id) => ({
+    id, label: t(`topics.${id}.label`), example: t(`topics.${id}.example`),
+  }));
+  const fields = [
+    "legend", "name", "company", "optional", "details", "placeholder", "hint", "open",
+    "copy", "copied", "copyError", "opened", "missing", "subject",
+  ] as const;
+  const copy = Object.fromEntries(fields.map((key) => [key, t(`form.${key}`)])) as InquiryCopy;
 
   return (
     <>
@@ -79,7 +88,12 @@ export default async function ContactPage({
       <section className="pb-20 sm:pb-28">
         <Container>
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
-            <div className="lg:col-span-4">
+            <div className="min-w-0 rounded-xl border border-border bg-charcoal/40 p-5 sm:p-8 lg:col-span-8">
+              <h2 className="mb-5 text-xl font-medium text-foreground">{t("inquiryTitle")}</h2>
+              <ProjectInquiry email={site.email} topics={topics} copy={copy} />
+            </div>
+
+            <aside className="min-w-0 lg:col-span-4">
               <span className="text-eyebrow flex items-center gap-3">
                 <span className="text-accent">●</span>
                 <span>{t("status")}</span>
@@ -93,20 +107,20 @@ export default async function ContactPage({
                   {site.location} · {t("remote")}
                 </div>
               </div>
-            </div>
 
-            <div className="grid grid-cols-1 gap-3 lg:col-span-8">
-              {socials.map((s) => (
-                <ContactCard
-                  key={s.label}
-                  label={s.label}
-                  value={valueFor(s.label, s.href)}
-                  href={s.href}
-                  icon={iconFor(s.icon)}
-                  external={s.icon !== "mail"}
-                />
-              ))}
-            </div>
+              <div className="mt-7 grid grid-cols-1 gap-3">
+                {socials.map((s) => (
+                  <ContactCard
+                    key={s.label}
+                    label={s.label}
+                    value={valueFor(s.label, s.href)}
+                    href={s.icon === "mail" ? s.href : "https://" + valueFor(s.label, s.href)}
+                    icon={iconFor(s.icon)}
+                    external={s.icon !== "mail"}
+                  />
+                ))}
+              </div>
+            </aside>
           </div>
         </Container>
       </section>
