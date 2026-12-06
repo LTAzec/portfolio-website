@@ -39,18 +39,9 @@ export async function generateMetadata({
     },
     description: site.description,
     metadataBase: new URL(site.url),
-    // hreflang signals — English is unprefixed, Dutch lives under /nl.
-    alternates: {
-      languages: {
-        en: "/",
-        nl: "/nl",
-        "x-default": "/",
-      },
-    },
     openGraph: {
       title: `${site.name} — ${site.role}`,
       description: site.description,
-      url: site.url,
       siteName: site.brand,
       locale: locale === "nl" ? "nl_BE" : "en_US",
       type: "website",

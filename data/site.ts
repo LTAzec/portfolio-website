@@ -12,7 +12,7 @@ export const site = {
   email: "yannisbertels@gmail.com",
   availability: "Available for new projects",
   founded: 2025,
-  url: "https://azec.digital",
+  url: "https://azecdigital.com",
 } as const;
 
 export const socials: SocialLink[] = [
