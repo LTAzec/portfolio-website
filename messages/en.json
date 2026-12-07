@@ -161,8 +161,15 @@
       "copied": "Message copied. Paste it into an email to the address on this page.",
       "copyError": "Couldn’t copy automatically. Select the text below and paste it into an email.",
       "opened": "Send your message from your email app. If it didn’t open, copy the message instead.",
-      "missing": "Choose a topic and enter your name and message.",
-      "subject": "Enquiry for AZEC Digital"
+      "missing": "Choose a topic and enter your name, email and message.",
+      "subject": "Enquiry for AZEC Digital",
+      "replyEmail": "Your email address",
+      "send": "Send your enquiry",
+      "sending": "Sending…",
+      "sent": "Your enquiry was sent. I’ll reply to the email address you entered.",
+      "failed": "Your message could not be sent. Try again or open it in your email app.",
+      "limited": "Too many attempts. Try again later or use your email app.",
+      "privacy": "I use your details to respond to your enquiry. Please don’t include sensitive information."
     }
   },
   "aboutPage": {

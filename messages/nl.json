@@ -161,8 +161,15 @@
       "copied": "Bericht gekopieerd. Plak het in een mail aan het e-mailadres op deze pagina.",
       "copyError": "Kopiëren lukte niet. Selecteer de tekst hieronder en plak die in een mail.",
       "opened": "Verstuur je bericht vanuit je mailapp. Opent die niet? Kopieer dan je bericht.",
-      "missing": "Kies een onderwerp en vul je naam en vraag in.",
-      "subject": "Vraag voor AZEC Digital"
+      "missing": "Kies een onderwerp en vul je naam, e-mailadres en vraag in.",
+      "subject": "Vraag voor AZEC Digital",
+      "replyEmail": "Je e-mailadres",
+      "send": "Verstuur je aanvraag",
+      "sending": "Bezig met versturen…",
+      "sent": "Je aanvraag is verstuurd. Ik antwoord op het e-mailadres dat je hebt ingevuld.",
+      "failed": "Versturen lukt nu niet. Probeer opnieuw of open je bericht in je mailapp.",
+      "limited": "Er zijn te veel pogingen geweest. Probeer straks opnieuw of gebruik je mailapp.",
+      "privacy": "Ik gebruik je gegevens om op je vraag te antwoorden. Deel hier geen gevoelige informatie."
     }
   },
   "aboutPage": {
