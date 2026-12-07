@@ -7,33 +7,35 @@ import { loc, locArr } from "@/lib/i18n";
  *   - "work" / "studio" → BackgroundSection (featured + compact rows)
  *   - "education"       → Education Timeline
  *
- * The AZ Turnhout entry is the featured one — the rest are deliberately
- * compact so the section reads honestly (one real software role, with
- * supporting context) rather than padding three jobs into the same weight.
- *
- * `year`, `featured` and `type` are control fields and stay untranslated;
- * the prose is bilingual via loc()/locArr().
+ * The current role is featured; earlier experience appears below it.
  */
 export const experience: TimelineItem[] = [
+  {
+    year: loc("2026 – present", "2026 – heden"),
+    title: "Software Engineer Industrial Automation & AI",
+    meta: "KSE",
+    category: loc("Current role", "Huidige functie"),
+    featured: true,
+    body: locArr(
+      [
+        "At KSE I develop software for industrial automation. I build tools that take repetitive work off engineers’ hands and help them configure control systems more consistently.",
+        "I also explore where AI can help in that workflow, for example by preparing configurations for engineers to review.",
+      ],
+      [
+        "Bij KSE bouw ik software voor industriële automatisatie. Ik ontwikkel tools die terugkerend werk van engineers overnemen en hen helpen om besturingssystemen op een consistente manier in te richten.",
+        "Ik onderzoek ook waar AI daarbij kan helpen, bijvoorbeeld door configuraties voor te bereiden die engineers daarna zelf controleren.",
+      ],
+    ),
+    type: "work",
+  },
   {
     year: "2024 — 2025",
     title: loc("Software Engineering Internship", "Stage software engineering"),
     meta: loc("AZ Turnhout — regional hospital", "AZ Turnhout — regionaal ziekenhuis"),
     category: loc("Software", "Software"),
-    featured: true,
-    body: locArr(
-      [
-        "Internship in the pharmacy department at AZ Turnhout. End-to-end build of the internal tooling around their bereidings-logboek — a SQL Server back-end with a repository layer of stored procedures, a Next.js front-end for daily use, a Python pipeline that migrated the legacy FileMaker data into the new schema, and a small PowerShell tool for AD-bound Microsoft 365 licence management.",
-        "What it actually taught me: how internal software is used in practice. Non-technical users, fragile existing workflows, and a strong need for idempotent migrations, audit-friendly logging and a UI that maps onto the paper rhythm people already trust. Most of the value was in the unglamorous parts — making the flow not break, not in shipping new features.",
-      ],
-      [
-        "Stage bij de apotheekafdeling van AZ Turnhout. End-to-end gebouwde interne tooling rond hun bereidingslogboek — een SQL Server-backend met een repository-laag van stored procedures, een Next.js-frontend voor dagelijks gebruik, een Python-pipeline die de oude FileMaker-data naar het nieuwe schema migreerde, en een kleine PowerShell-tool voor Microsoft 365-licentiebeheer gekoppeld aan Active Directory.",
-        "Wat het me echt leerde: hoe interne software in de praktijk wordt gebruikt. Niet-technische gebruikers, kwetsbare bestaande workflows en een sterke behoefte aan idempotente migraties, controleerbare logging en een UI die aansluit op het papieren ritme dat mensen al vertrouwen. De meeste waarde zat in de onglamoureuze delen — zorgen dat de flow niet breekt, niet in nieuwe features.",
-      ],
-    ),
     description: loc(
-      "Internal pharmacy tooling — SQL Server, Next.js, Python migration pipeline and a PowerShell licence utility. Real users, real workflows, end-to-end ownership.",
-      "Interne apotheektooling — SQL Server, Next.js, een Python-migratiepipeline en een PowerShell-licentietool. Echte gebruikers, echte workflows, eigenaarschap van begin tot eind.",
+      "I worked on software for the hospital pharmacy and learned how to fit new tools around the work of the people using them every day.",
+      "Ik werkte aan software voor de ziekenhuisapotheek en leerde hoe je nieuwe tools laat aansluiten op het dagelijkse werk van gebruikers.",
     ),
     type: "work",
   },

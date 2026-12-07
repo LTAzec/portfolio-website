@@ -1,82 +1,66 @@
-/**
- * About-page content. Kept separate from the home-page narrative
- * because the about story is biographical, not studio-marketing.
- *
- * NB: project content is intentionally NOT duplicated here. The
- * Personal Projects section pulls directly from `data/projects.ts`
- * via <ProjectShelf />, so adding a project to projects.ts is the
- * only step needed for it to show up on /about.
- */
-
 import { loc, locArr } from "@/lib/i18n";
 
 export interface FocusArea {
-  /** Mono numeral, e.g. "01". */
   index: string;
   title: string;
   description: string;
 }
 
-/** Hero chip-row — three short identities under the title. */
 export const roleChips: string[] = locArr(
-  ["Junior Software Developer", "Product Builder", "AZEC Digital"],
-  ["Junior software developer", "Product builder", "AZEC Digital"],
+  ["Software Developer", "Industrial Automation & AI", "AZEC Digital"],
+  ["Softwareontwikkelaar", "Industriële automatisatie & AI", "AZEC Digital"],
 );
 
-/** Profile paragraphs — written first-person but restrained. */
 export const profileParagraphs: string[] = locArr(
   [
-    "I'm Yannis Bertels, a Belgium-based developer based in Turnhout. I work end-to-end across full-stack web, mobile and internal tooling, with a soft spot for the parts of software that are usually invisible — automations, migrations, internal CLIs and the quiet plumbing that makes a system reliable in the long run.",
-    "Most of what I build lives behind the scenes. Hospital pharmacy tooling. Migration pipelines. AD-bound licence utilities. The kind of software measured by whether someone notices it less over time. AZEC Digital is the umbrella for that work — my personal studio identity for the things I build, ship and keep iterating on.",
-    "On the product side, I lean into AI integrations, voice interfaces and sport / climbing technology — the projects I keep coming back to in my own time. They're how I keep my edges sharp on the parts of the stack the day job doesn't always touch.",
+    "I’m Yannis Bertels, a software developer based in Turnhout. Through AZEC Digital, I help businesses make everyday work simpler. I build websites you can update yourself and tools that take repetitive tasks off your hands.",
+    "I like building software around the way people already work. In my own time, I also experiment with AI, voice controls and tools for climbing and training.",
   ],
   [
-    "Ik ben Yannis Bertels, een developer uit Turnhout. Ik werk end-to-end aan full-stack web, mobiel en interne tooling, met een voorliefde voor de delen van software die meestal onzichtbaar zijn — automatiseringen, migraties, interne CLI's en het stille leidingwerk dat een systeem op lange termijn betrouwbaar houdt.",
-    "Het meeste van wat ik bouw, draait achter de schermen. Tooling voor een ziekenhuisapotheek. Migratiepipelines. Licentietools gekoppeld aan Active Directory. Het soort software dat je afmeet aan de mate waarin mensen het na verloop van tijd minder opmerken. AZEC Digital is de paraplu voor dat werk — mijn persoonlijke studio-identiteit voor de dingen die ik bouw, oplever en blijf verbeteren.",
-    "Aan de productkant trek ik naar AI-integraties, voice-interfaces en sport- en klimtechnologie — de projecten waar ik in mijn eigen tijd steeds op terugkom. Zo houd ik mezelf scherp op de delen van de stack die het dagelijkse werk niet altijd raakt.",
+    "Ik ben Yannis Bertels, softwareontwikkelaar uit Turnhout. Met AZEC Digital help ik bedrijven om hun werk eenvoudiger te maken. Ik bouw bijvoorbeeld websites waarop je zelf projecten kunt toevoegen, of tools die terugkerend handwerk overnemen.",
+    "Ik werk graag aan oplossingen die passen bij hoe mensen hun werk doen, in plaats van andersom. In mijn vrije tijd experimenteer ik ook met AI, spraakbediening en tools voor klimmen en trainen.",
   ],
 );
 
-/** Focus areas — short editorial chips after the projects section. */
 export const focusAreas: FocusArea[] = [
   {
     index: "01",
-    title: loc("Internal tooling", "Interne tooling"),
+    title: loc("Internal tools", "Interne tools"),
     description: loc(
-      "Domain-shaped apps that map onto the real workflow of the people using them — not generic admin panels.",
-      "Apps die op het echte werkproces van de gebruikers zijn afgestemd — geen generieke adminpanelen.",
+      "Tools built around the tasks people do every day.",
+      "Tools die aansluiten op het dagelijkse werk van de mensen die ze gebruiken.",
     ),
   },
   {
     index: "02",
-    title: loc("Automation", "Automatisering"),
+    title: loc("Automation", "Automatisatie"),
     description: loc(
-      "Small CLIs, idempotent migrations, scheduled jobs. The quiet leverage that pays compounding returns.",
-      "Kleine CLI's, idempotente migraties, geplande taken. De stille hefboom die op termijn blijft opbrengen.",
+      "Reduce repetitive work, such as copying data or preparing the same report every week.",
+      "Minder terugkerend werk, zoals gegevens overtypen of elke week hetzelfde rapport maken.",
     ),
   },
   {
     index: "03",
     title: loc("AI integrations", "AI-integraties"),
     description: loc(
-      "LLM tool use, voice agents and assistants wired into actual products — not chat demos.",
-      "LLM-tool use, voice-agents en assistenten ingebouwd in échte producten — geen chatdemo's.",
+      "Add AI to a tool when it makes a specific task easier.",
+      "AI toevoegen aan een tool als het een concrete taak makkelijker maakt.",
     ),
   },
   {
     index: "04",
-    title: loc("Polished interfaces", "Verzorgde interfaces"),
+    title: loc("Clear interfaces", "Duidelijke interfaces"),
     description: loc(
-      "Editorial UI, strong typography, restrained motion. The details that decide whether software feels professional.",
-      "Editoriale UI, sterke typografie, ingetogen beweging. De details die bepalen of software professioneel aanvoelt.",
+      "Clean layouts that make it easy to see what to do next.",
+      "Een verzorgde vormgeving waarin je meteen ziet wat je kunt doen.",
     ),
   },
   {
     index: "05",
-    title: loc("Sport & climbing tech", "Sport- en klimtech"),
+    title: loc("Climbing & training", "Klimmen en trainen"),
     description: loc(
-      "Personal projects in bouldering, training and movement — the corner of the stack I keep returning to for fun.",
-      "Persoonlijke projecten rond bouldering, training en beweging — de hoek van de stack waar ik voor de lol op terugkom.",
+      "Personal projects inspired by bouldering, training and movement.",
+      "Eigen projecten rond boulderen, training en beweging.",
     ),
   },
 ];

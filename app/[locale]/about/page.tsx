@@ -29,7 +29,7 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: "aboutPage" });
   return {
     title: `${t("metaTitle")} — ${site.name}`,
-    description: `${site.founder} — Junior Software Developer based in Turnhout. Full-stack, automation and AI work behind AZEC Digital.`,
+    description: t("metaDescription"),
   };
 }
 
