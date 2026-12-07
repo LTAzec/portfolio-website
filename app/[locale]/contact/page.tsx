@@ -71,11 +71,29 @@ export default async function ContactPage({
   const topics = (["website", "automation", "ai", "other"] as const).map((id) => ({
     id, label: t(`topics.${id}.label`), example: t(`topics.${id}.example`),
   }));
-  const fields = [
-    "legend", "name", "company", "optional", "details", "placeholder", "hint", "open",
-    "copy", "copied", "copyError", "opened", "missing", "subject",
-  ] as const;
-  const copy = Object.fromEntries(fields.map((key) => [key, t(`form.${key}`)])) as InquiryCopy;
+  const copy: InquiryCopy = {
+    legend: t("form.legend"),
+    name: t("form.name"),
+    replyEmail: t("form.replyEmail"),
+    send: t("form.send"),
+    sending: t("form.sending"),
+    sent: t("form.sent"),
+    failed: t("form.failed"),
+    limited: t("form.limited"),
+    privacy: t("form.privacy"),
+    company: t("form.company"),
+    optional: t("form.optional"),
+    details: t("form.details"),
+    placeholder: t("form.placeholder"),
+    hint: t("form.hint"),
+    open: t("form.open"),
+    copy: t("form.copy"),
+    copied: t("form.copied"),
+    copyError: t("form.copyError"),
+    opened: t("form.opened"),
+    missing: t("form.missing"),
+    subject: t("form.subject"),
+  };
 
   return (
     <>
