@@ -13,7 +13,7 @@ import { site } from "@/data/site";
  * Two layouts: mobile flex column + desktop 7/5 grid. Shared content
  * blocks defined once as local JSX vars.
  *
- * CTAs route to the dedicated pages (/projects, /contact) via locale-aware
+ * CTAs link to contact and the services section via locale-aware
  * links so the active language is preserved on navigation.
  */
 export function Hero() {
@@ -43,15 +43,15 @@ export function Hero() {
 
   const ctas = (
     <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
-      <Button href="/projects" variant="primary" size="lg">
-        {t("viewWork")}
+      <Button href="/contact" variant="primary" size="lg">
+        {t("getInTouch")}
         <Arrow />
       </Button>
       <Link
-        href="/contact"
+        href="/#services"
         className="group inline-flex items-center gap-1.5 text-[14px] font-medium text-foreground transition-colors hover:text-accent"
       >
-        {t("getInTouch")}
+        {t("viewServices")}
         <span
           aria-hidden
           className="transition-transform duration-200 group-hover:translate-x-0.5"
@@ -68,7 +68,7 @@ export function Hero() {
         <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-50" />
         <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-accent" />
       </span>
-      <span>{site.availability}</span>
+      <span>{t("locationNote")}</span>
     </div>
   );
 
@@ -100,7 +100,7 @@ export function Hero() {
         <div className="mt-12 border-t border-border pt-5 sm:mt-20 lg:mt-32">
           <div className="text-eyebrow flex flex-wrap items-center justify-between gap-y-2 text-[10px]">
             <span>
-              {site.location} · {t("remote")}
+              {t("locationLine")}
             </span>
             <span className="hidden sm:inline">
               {t("est", { year: String(site.founded) })}

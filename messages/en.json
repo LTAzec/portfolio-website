@@ -3,7 +3,8 @@
     "home": "Home",
     "projects": "Projects",
     "about": "About",
-    "contact": "Contact"
+    "contact": "Contact",
+    "services": "Services"
   },
   "common": {
     "language": "Language",
@@ -29,20 +30,43 @@
     }
   },
   "hero": {
-    "eyebrow": "Studio",
-    "subtitle": "A portfolio of digital products, interfaces, tooling and AI-driven experiments — built with clarity, usability and <accent>clean</accent> execution.",
-    "viewWork": "View work",
-    "getInTouch": "Get in touch",
-    "remote": "Remote",
+    "eyebrow": "Digital studio for small businesses",
+    "subtitle": "I build <accent>websites, automations and custom tools</accent> for small businesses in Turnhout and the Kempen. Get more enquiries or spend less time on manual work.",
+    "getInTouch": "Tell me about your project",
     "est": "Est. {year}",
-    "seeProjects": "See projects"
+    "seeProjects": "See projects",
+    "viewServices": "Explore services",
+    "locationNote": "Work directly with Yannis",
+    "locationLine": "Turnhout · Kempen · Available remotely"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "What I can '{'build for you'}'.",
+    "websites": {
+      "title": "Custom websites",
+      "description": "A fast, mobile-friendly site that shows what you do and makes it easy for customers to get in touch.",
+      "first": "Services, recent work and quote requests",
+      "second": "Add photos and projects yourself"
+    },
+    "automation": {
+      "title": "Workflow automation",
+      "description": "Spend less time copying information and chasing enquiries. I connect the tools you already use.",
+      "first": "Capture enquiries automatically",
+      "second": "Notifications, follow-ups and reporting"
+    },
+    "custom": {
+      "title": "Custom tools & AI",
+      "description": "A simple tool built around how you work. I use AI only where it actually helps.",
+      "first": "Internal dashboards or request tools",
+      "second": "Find answers in your documents faster"
+    }
   },
   "about": {
     "eyebrow": "About",
-    "title": "A studio of '{'one'}', building practical software.",
-    "subtitle": "Run by {founder} — a developer focused on digital products, internal tooling and AI-driven experiments. Background in full-stack engineering with a strong focus on product, usability and clean execution.",
-    "p1": "Most projects start as practical problems. An internal team needs better tooling. A small business wants a polished web presence. An experiment wants to become a real product. The studio takes those briefs and ships them end-to-end.",
-    "p2": "The work spans web applications, internal interfaces, automation tools and AI-driven side projects. Different domains, same approach — build the thing that actually solves the problem, make it feel professional, ship it.",
+    "title": "One point of contact, from '{'idea to launch'}'.",
+    "subtitle": "I’m {founder}, the developer behind AZEC Digital. I work from Turnhout, and you work directly with me.",
+    "p1": "We start with what needs to improve: a website that brings in enquiries, a task that takes too long or a tool you’re missing.",
+    "p2": "I suggest a first version you can try. We then improve what makes the most difference in practice.",
     "readMore": "Read full profile",
     "approachEyebrow": "Approach",
     "approach": {
@@ -63,8 +87,8 @@
   },
   "featured": {
     "eyebrow": "Selected work",
-    "title": "Recent '{'projects'}' — shipped end-to-end.",
-    "subtitle": "A snapshot of recent work — internal tooling, AI products, marketing sites and personal projects.",
+    "title": "From idea to '{'working project'}'.",
+    "subtitle": "Explore websites for local businesses alongside examples of internal tools and AI.",
     "showing": "Showing {shown} of {total}",
     "featuredCount": "{count} featured",
     "viewAll": "View all projects"
@@ -74,7 +98,9 @@
     "ctaTitle": "Tell me '{'what you want to improve.'}'",
     "ctaSubtitle": "Websites, automation, AI and custom tools. Send a quick message; no call needed.",
     "ctaPrimary": "Tell me about your project",
-    "ctaSecondary": "See all projects"
+    "ctaSecondary": "See all projects",
+    "metaTitle": "Websites, automation and custom tools in Turnhout",
+    "metaDescription": "AZEC Digital builds websites, automations and custom tools for small businesses in Turnhout and the Kempen."
   },
   "projectsPage": {
     "metaTitle": "Projects",

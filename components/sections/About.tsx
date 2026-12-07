@@ -26,7 +26,7 @@ export function About() {
           {/* Left — heading + intro */}
           <div className="lg:col-span-7">
             <SectionHeading
-              index="02"
+              index="04"
               eyebrow={t("eyebrow")}
               title={t("title")}
               subtitle={t("subtitle", { founder: site.founder })}

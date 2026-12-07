@@ -3,7 +3,8 @@
     "home": "Home",
     "projects": "Projecten",
     "about": "Over",
-    "contact": "Contact"
+    "contact": "Contact",
+    "services": "Diensten"
   },
   "common": {
     "language": "Taal",
@@ -29,20 +30,43 @@
     }
   },
   "hero": {
-    "eyebrow": "Studio",
-    "subtitle": "Een portfolio van digitale producten, interfaces, tooling en AI-gedreven experimenten — gebouwd met helderheid, bruikbaarheid en <accent>strakke</accent> uitvoering.",
-    "viewWork": "Bekijk werk",
-    "getInTouch": "Neem contact op",
-    "remote": "Remote",
+    "eyebrow": "Digitale studio voor kleine bedrijven",
+    "subtitle": "Ik bouw <accent>websites, automatisaties en tools op maat</accent> voor bedrijven in Turnhout en de Kempen. Om meer aanvragen te krijgen of minder werk met de hand te doen.",
+    "getInTouch": "Vertel over je project",
     "est": "Sinds {year}",
-    "seeProjects": "Bekijk projecten"
+    "seeProjects": "Bekijk projecten",
+    "viewServices": "Bekijk de diensten",
+    "locationNote": "Rechtstreeks contact met Yannis",
+    "locationLine": "Turnhout · De Kempen · Ook op afstand"
+  },
+  "services": {
+    "eyebrow": "Diensten",
+    "title": "Wat ik voor je '{'kan bouwen'}'.",
+    "websites": {
+      "title": "Websites op maat",
+      "description": "Een snelle site die op je gsm goed werkt en duidelijk maakt waarom klanten bij jou moeten zijn.",
+      "first": "Diensten, realisaties en offerteaanvragen",
+      "second": "Zelf foto’s en projecten toevoegen"
+    },
+    "automation": {
+      "title": "Automatisaties",
+      "description": "Minder gegevens overtypen en minder aanvragen die blijven liggen. Ik verbind de tools die je al gebruikt.",
+      "first": "Aanvragen automatisch verzamelen",
+      "second": "Meldingen, opvolging en rapporten"
+    },
+    "custom": {
+      "title": "Tools op maat & AI",
+      "description": "Een eenvoudige tool voor jouw manier van werken. Ik gebruik AI alleen als het je echt iets oplevert.",
+      "first": "Interne dashboards of aanvraagtools",
+      "second": "Sneller antwoorden vinden in je documenten"
+    }
   },
   "about": {
     "eyebrow": "Over",
-    "title": "Een studio van '{'één'}' die praktische software bouwt.",
-    "subtitle": "Gerund door {founder} — een developer gericht op digitale producten, interne tooling en AI-gedreven experimenten. Achtergrond in full-stack engineering met een sterke focus op product, bruikbaarheid en strakke uitvoering.",
-    "p1": "De meeste projecten beginnen als praktische problemen. Een intern team heeft betere tooling nodig. Een kleine onderneming wil een verzorgde online aanwezigheid. Een experiment wil een echt product worden. De studio neemt die briefings en levert ze end-to-end op.",
-    "p2": "Het werk loopt van webapplicaties en interne interfaces tot automatiseringstools en AI-gedreven hobbyprojecten. Verschillende domeinen, dezelfde aanpak — bouw datgene wat het probleem echt oplost, laat het professioneel aanvoelen, lever het op.",
+    "title": "Eén aanspreekpunt, van '{'idee tot oplevering'}'.",
+    "subtitle": "Ik ben {founder}, de ontwikkelaar achter AZEC Digital. Ik bouw vanuit Turnhout en je werkt rechtstreeks met mij.",
+    "p1": "We beginnen bij wat beter moet: een website die meer aanvragen oplevert, een taak die te veel tijd kost of een tool die je nog mist.",
+    "p2": "Ik stel een eerste versie voor die je kunt uitproberen. Daarna verbeteren we wat in de praktijk het meeste verschil maakt.",
     "readMore": "Lees het volledige profiel",
     "approachEyebrow": "Aanpak",
     "approach": {
@@ -63,8 +87,8 @@
   },
   "featured": {
     "eyebrow": "Geselecteerd werk",
-    "title": "Recente '{'projecten'}' — end-to-end opgeleverd.",
-    "subtitle": "Een momentopname van recent werk — interne tooling, AI-producten, marketingsites en persoonlijke projecten.",
+    "title": "Van idee naar '{'werkend project'}'.",
+    "subtitle": "Bekijk websites voor lokale bedrijven en voorbeelden van interne tools en AI.",
     "showing": "{shown} van {total} getoond",
     "featuredCount": "{count} uitgelicht",
     "viewAll": "Bekijk alle projecten"
@@ -74,7 +98,9 @@
     "ctaTitle": "Vertel me waar je '{'op vastloopt.'}'",
     "ctaSubtitle": "Voor websites, automatisaties, AI en tools op maat. Stuur een kort bericht; bellen hoeft niet.",
     "ctaPrimary": "Vertel over je project",
-    "ctaSecondary": "Bekijk alle projecten"
+    "ctaSecondary": "Bekijk alle projecten",
+    "metaTitle": "Websites, automatisaties en maatwerk in Turnhout",
+    "metaDescription": "AZEC Digital bouwt websites, automatisaties en tools op maat voor kleine bedrijven in Turnhout en de Kempen."
   },
   "projectsPage": {
     "metaTitle": "Projecten",

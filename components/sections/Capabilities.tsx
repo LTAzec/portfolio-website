@@ -19,7 +19,7 @@ export function Capabilities() {
     <section id="skills" className="py-24 sm:py-32 lg:py-40">
       <Container>
         <SectionHeading
-          index="03"
+          index="05"
           eyebrow={t("eyebrow")}
           title={t("title")}
           subtitle={t("subtitle")}

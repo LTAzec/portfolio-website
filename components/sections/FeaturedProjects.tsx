@@ -35,7 +35,7 @@ export async function FeaturedProjects() {
     <section id="projects" className="relative py-24 sm:py-32 lg:py-40">
       <Container>
         <SectionHeading
-          index="04"
+          index="03"
           eyebrow={t("eyebrow")}
           title={t("title")}
           subtitle={t("subtitle")}

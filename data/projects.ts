@@ -1018,7 +1018,7 @@ const baseProjects: Project[] = [
     links: {
       // NOTE: confirm the real production URL with the client; this is the
       // current best guess — easy to swap when you have the canonical domain.
-      live: "https://jansencardetailing.be",
+      live: "https://www.jansencardetailing.com",
     },
     caseStudy: {
       overview: loc(
@@ -1782,10 +1782,10 @@ const baseProjects: Project[] = [
 // Keep the editorial project order explicit and independent from where a
 // large case-study object lives in this file.
 const featuredProjectOrder = [
+  "jansen-car-detailing",
+  "bsmetallic",
   "az-turnhout-tooling",
   "aria",
-  "bsmetallic",
-  "jansen-car-detailing",
 ];
 
 const orderedProjects = [...baseProjects].sort((a, b) => {
