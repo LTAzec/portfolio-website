@@ -64,20 +64,20 @@
   "about": {
     "eyebrow": "About",
     "title": "One point of contact, from '{'idea to launch'}'.",
-    "subtitle": "I’m {founder}, the developer behind AZEC Digital. I work from Turnhout, and you work directly with me.",
-    "p1": "We start with what needs to improve: a website that brings in enquiries, a task that takes too long or a tool you’re missing.",
-    "p2": "I suggest a first version you can try. We then improve what makes the most difference in practice.",
-    "readMore": "Read full profile",
-    "approachEyebrow": "Approach",
+    "subtitle": "I’m {founder}, the developer behind AZEC Digital. Based in Turnhout, I help businesses with websites, automation and custom tools. You work directly with me, from the first conversation to delivery.",
+    "p1": "We look at what could work better. Maybe you want more enquiries through your website, less time spent on repetitive tasks, or a tool that fits the way your business works.",
+    "p2": "I build an early version you can try, then refine it based on your feedback.",
+    "readMore": "More about me",
+    "approachEyebrow": "My approach",
     "approach": {
-      "practicalTitle": "Practical first",
-      "practicalDesc": "Solve the real problem first. Polish, refinement and visual craft come after the thing actually works.",
-      "cleanTitle": "Clean execution",
-      "cleanDesc": "Strong typography, restrained motion, focused interactions. Details compound — the small ones decide whether software feels professional.",
-      "endToEndTitle": "Built end-to-end",
-      "endToEndDesc": "From data layer to UX, shipped as one piece. No hand-offs in the middle, no rough edges between parts.",
-      "iterateTitle": "Iterate small",
-      "iterateDesc": "Ship the smallest valuable thing, then refine from real feedback. Speed of feedback is the single biggest predictor of quality."
+      "practicalTitle": "Understand what you need",
+      "practicalDesc": "We talk through how you work today and where you lose time or miss opportunities.",
+      "cleanTitle": "Clear and easy to use",
+      "cleanDesc": "I pay attention to the details so the result looks polished and works smoothly.",
+      "endToEndTitle": "Work directly with me",
+      "endToEndDesc": "You discuss your questions and ideas with the person building it.",
+      "iterateTitle": "Try it early",
+      "iterateDesc": "You don’t have to wait until everything is finished to see how it works in practice."
     }
   },
   "capabilities": {

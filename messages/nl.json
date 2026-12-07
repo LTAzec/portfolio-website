@@ -64,20 +64,20 @@
   "about": {
     "eyebrow": "Over",
     "title": "Eén aanspreekpunt, van '{'idee tot oplevering'}'.",
-    "subtitle": "Ik ben {founder}, de ontwikkelaar achter AZEC Digital. Ik bouw vanuit Turnhout en je werkt rechtstreeks met mij.",
-    "p1": "We beginnen bij wat beter moet: een website die meer aanvragen oplevert, een taak die te veel tijd kost of een tool die je nog mist.",
-    "p2": "Ik stel een eerste versie voor die je kunt uitproberen. Daarna verbeteren we wat in de praktijk het meeste verschil maakt.",
-    "readMore": "Lees het volledige profiel",
-    "approachEyebrow": "Aanpak",
+    "subtitle": "Ik ben {founder}, de ontwikkelaar achter AZEC Digital. Vanuit Turnhout help ik bedrijven met websites, automatisaties en tools op maat. Je werkt rechtstreeks met mij, van het eerste gesprek tot de oplevering.",
+    "p1": "We bekijken samen wat beter kan. Misschien wil je online meer aanvragen krijgen, minder tijd kwijt zijn aan terugkerend werk of een tool die beter past bij hoe je bedrijf werkt.",
+    "p2": "Ik maak een eerste versie die je zelf kunt proberen. Op basis van jouw feedback werk ik die verder af.",
+    "readMore": "Meer over mij",
+    "approachEyebrow": "Mijn aanpak",
     "approach": {
-      "practicalTitle": "Praktisch eerst",
-      "practicalDesc": "Los eerst het echte probleem op. Afwerking, verfijning en visuele zorg komen pas nadat het ding echt werkt.",
-      "cleanTitle": "Strakke uitvoering",
-      "cleanDesc": "Sterke typografie, ingetogen beweging, gefocuste interacties. Details tellen op — de kleine bepalen of software professioneel aanvoelt.",
-      "endToEndTitle": "End-to-end gebouwd",
-      "endToEndDesc": "Van datalaag tot UX, als één geheel opgeleverd. Geen overdrachten halverwege, geen ruwe randen tussen onderdelen.",
-      "iterateTitle": "Klein itereren",
-      "iterateDesc": "Lever het kleinste waardevolle ding op en verfijn daarna op echte feedback. De snelheid van feedback voorspelt kwaliteit het sterkst."
+      "practicalTitle": "Eerst begrijpen wat je nodig hebt",
+      "practicalDesc": "We bespreken hoe je vandaag werkt en waar je tijd verliest of kansen laat liggen.",
+      "cleanTitle": "Helder en makkelijk in gebruik",
+      "cleanDesc": "Ik let op de afwerking, zodat het er verzorgd uitziet én vlot werkt.",
+      "endToEndTitle": "Rechtstreeks contact",
+      "endToEndDesc": "Je bespreekt je vragen en ideeën met de persoon die het ook bouwt.",
+      "iterateTitle": "Op tijd kunnen testen",
+      "iterateDesc": "Je hoeft niet te wachten tot alles af is om te zien of het in de praktijk werkt."
     }
   },
   "capabilities": {
