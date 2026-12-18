@@ -28,24 +28,6 @@ export const serviceCopy = {
           "Als je regelmatig foto’s, projecten of prijzen verandert, kan ik een CMS voorzien. Heb je vooral vaste informatie? Dan houden we het eenvoudiger."
         ]
       ],
-      "project": {
-        "name": "Jansen Car Detailing",
-        "slug": "jansen-car-detailing",
-        "label": "Klantproject · Website",
-        "heading": "Van auto’s detailen naar een website die dat werk toont",
-        "context": "Bij een detailingbedrijf wil je snel zien wat een behandeling inhoudt en welk resultaat je kunt verwachten. Daarvoor hoef je niet eerst een bericht te sturen of door losse foto’s op sociale media te zoeken.",
-        "work": "Ik ontwierp en bouwde een website waarop diensten en afgewerkte auto’s elk hun eigen plek hebben. Bezoekers kunnen op hun gsm het aanbod bekijken, door realisaties bladeren en vanuit de site contact opnemen.",
-        "takeaway": "Dezelfde opbouw werkt voor andere vakmensen: leg uit wat je doet, laat het resultaat zien en maak de volgende stap duidelijk. Bij BSMetallic ligt het accent bijvoorbeeld op foto’s van maatwerk in metaal.",
-        "steps": [
-          "Diensten vergelijken",
-          "Realisaties bekijken",
-          "Een aanvraag sturen"
-        ],
-        "secondary": [
-          "BSMetallic",
-          "bsmetallic"
-        ]
-      },
       "start": [
         "Wat heb ik nodig om te starten?",
         "Een korte uitleg over je bedrijf, je belangrijkste diensten en een paar foto’s van je werk zijn genoeg voor een eerste gesprek. We bekijken samen wat bezoekers moeten kunnen vinden en of je zelf inhoud wilt aanpassen."
@@ -140,24 +122,6 @@ export const serviceCopy = {
           "If you update photos, projects or prices regularly, I can add a CMS. If most of your information stays the same, we can keep it simpler."
         ]
       ],
-      "project": {
-        "name": "Jansen Car Detailing",
-        "slug": "jansen-car-detailing",
-        "label": "Client project · Website",
-        "heading": "A website that shows what good detailing looks like",
-        "context": "When you are comparing detailing services, you want to understand the treatment and see the expected result without having to send a message or search through social media photos first.",
-        "work": "I designed and built a site that gives both services and finished cars a clear place. Customers can look through the options and completed work on their phone, then contact the business directly from the site.",
-        "takeaway": "The same structure works for other trades: explain the work, show the result and make the next step clear. For BSMetallic, the emphasis is on photos of finished custom metalwork.",
-        "steps": [
-          "Compare services",
-          "See completed work",
-          "Send an enquiry"
-        ],
-        "secondary": [
-          "BSMetallic",
-          "bsmetallic"
-        ]
-      },
       "start": [
         "What do I need to get started?",
         "A short introduction to your business, your main services and a few photos are enough for a first conversation. We can then decide what visitors need to find and whether you want to edit the site yourself."
