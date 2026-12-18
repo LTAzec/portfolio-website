@@ -33,7 +33,7 @@ export default async function ServicePage({ params }: Props) {
   if (!isServiceSlug(slug)) notFound();
   setRequestLocale(locale);
   const nl = locale === "nl";
-  const { heading, intro, sections, cases } = serviceCopy[nl ? "nl" : "en"][slug];
+  const { heading, intro, sections, project, start } = serviceCopy[nl ? "nl" : "en"][slug];
 
   return (
     <>
@@ -44,21 +44,58 @@ export default async function ServicePage({ params }: Props) {
           <p className="mt-5 max-w-2xl text-pretty leading-relaxed text-muted">{intro}</p>
         </Container>
       </section>
-      <section className="pb-16 sm:pb-24">
+      <section aria-labelledby="example-heading" className="pb-16 sm:pb-24">
         <Container>
-          <div className="grid gap-4 md:grid-cols-3">
-            {sections.map(([title, detail], index) => (
-              <article key={title} className="rounded-xl border border-border bg-charcoal/40 p-6 sm:p-8">
-                <h2 className="text-xl font-medium">{title}</h2>
-                <p className="mt-3 text-[15px] leading-relaxed text-muted">{detail}</p>
-                {index === 2 && cases.length > 0 && (
-                  <ul className="mt-4 space-y-2 text-sm text-accent">
-                    {cases.map(([name, project]) => <li key={project}><Link className="hover:underline" href={"/projects/" + project}>{name}</Link></li>)}
-                  </ul>
-                )}
-              </article>
-            ))}
+          <div className="overflow-hidden rounded-2xl border border-border bg-charcoal/40">
+            <div className="grid gap-8 p-6 sm:p-10 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:gap-12">
+              <div className="min-w-0 space-y-4">
+                <p className="text-eyebrow text-accent">{project.label} / {project.name}</p>
+                <h2 id="example-heading" className="text-balance text-2xl font-medium tracking-tight sm:text-3xl">{project.heading}</h2>
+                <div className="max-w-prose space-y-4 text-[15px] leading-relaxed text-muted">
+                  <p>{project.context}</p>
+                  <p>{project.work}</p>
+                </div>
+                <div className="flex flex-wrap gap-x-6 gap-y-3 pt-2 text-sm font-medium text-accent">
+                  <Link href={`/projects/${project.slug}`} className="underline-offset-4 hover:underline">
+                    {nl ? "Bekijk het project:" : "View the project:"} {project.name} <span aria-hidden="true">→</span>
+                  </Link>
+                  {"secondary" in project && (
+                    <Link href={`/projects/${project.secondary[1]}`} className="underline-offset-4 hover:underline">
+                      {nl ? "Bekijk ook" : "See also"} {project.secondary[0]} <span aria-hidden="true">→</span>
+                    </Link>
+                  )}
+                </div>
+              </div>
+              <aside className="min-w-0 rounded-xl border border-border bg-background/60 p-5 sm:p-6">
+                <h3 className="text-sm font-medium text-foreground">{nl ? "Zo werkt het" : "How it works"}</h3>
+                <ol className="mt-4 divide-y divide-border">
+                  {project.steps.map((step, index) => (
+                    <li key={step} className="flex items-start gap-3 py-3 text-sm leading-relaxed text-foreground/90">
+                      <span aria-hidden="true" className="mt-0.5 shrink-0 font-mono text-xs text-accent">{String(index + 1).padStart(2, "0")}</span>
+                      {step}
+                    </li>
+                  ))}
+                </ol>
+              </aside>
+            </div>
+            <div className="border-t border-border px-6 py-6 sm:px-10">
+              <h3 className="font-medium">{nl ? "Wat kan dat voor jouw bedrijf betekenen?" : "What could this mean for your business?"}</h3>
+              <p className="mt-2 max-w-3xl text-[15px] leading-relaxed text-muted">{project.takeaway}</p>
+            </div>
           </div>
+        </Container>
+      </section>
+      <section aria-labelledby="approach-heading" className="pb-16 sm:pb-24">
+        <Container>
+          <h2 id="approach-heading" className="text-2xl font-medium tracking-tight sm:text-3xl">{nl ? "Hoe pak ik het aan?" : "How I approach it"}</h2>
+          <dl className="mt-6 max-w-3xl divide-y divide-border border-y border-border">
+            {[...sections, start].map(([title, detail]) => (
+              <div key={title} className="grid gap-2 py-5 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] sm:gap-6">
+                <dt className="font-medium text-foreground">{title}</dt>
+                <dd className="text-[15px] leading-relaxed text-muted">{detail}</dd>
+              </div>
+            ))}
+          </dl>
         </Container>
       </section>
       <CTASection
