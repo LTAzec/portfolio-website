@@ -1,5 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Container } from "@/components/layout/Container";
+import { Link } from "@/i18n/navigation";
+import { servicePaths } from "@/data/services-seo";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const services = ["websites", "automation", "custom"] as const;
@@ -36,6 +38,9 @@ export function Services() {
                   </li>
                 ))}
               </ul>
+              <Link href={servicePaths[key]} className="mt-5 self-start text-sm font-medium text-accent hover:underline">
+                {t(`${key}.more`)} <span aria-hidden="true">→</span>
+              </Link>
             </li>
           ))}
         </ul>

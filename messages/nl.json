@@ -46,19 +46,22 @@
       "title": "Websites op maat",
       "description": "Een snelle site die op je gsm goed werkt en duidelijk maakt waarom klanten bij jou moeten zijn.",
       "first": "Diensten, realisaties en offerteaanvragen",
-      "second": "Zelf foto’s en projecten toevoegen"
+      "second": "Zelf foto’s en projecten toevoegen",
+      "more": "Meer over websites op maat"
     },
     "automation": {
       "title": "Automatisaties",
       "description": "Minder gegevens overtypen en minder aanvragen die blijven liggen. Ik verbind de tools die je al gebruikt.",
       "first": "Aanvragen automatisch verzamelen",
-      "second": "Meldingen, opvolging en rapporten"
+      "second": "Meldingen, opvolging en rapporten",
+      "more": "Meer over automatisaties"
     },
     "custom": {
       "title": "Tools op maat & AI",
       "description": "Een eenvoudige tool voor jouw manier van werken. Ik gebruik AI alleen als het je echt iets oplevert.",
       "first": "Interne dashboards of aanvraagtools",
-      "second": "Sneller antwoorden vinden in je documenten"
+      "second": "Sneller antwoorden vinden in je documenten",
+      "more": "Meer over AI en tools op maat"
     }
   },
   "about": {
@@ -103,7 +106,7 @@
     "metaDescription": "AZEC Digital bouwt websites, automatisaties en tools op maat voor kleine bedrijven in Turnhout en de Kempen."
   },
   "projectsPage": {
-    "metaTitle": "Projecten",
+    "metaTitle": "Projecten: websites, automatisatie en tools",
     "metaDescription": "Alle projecten van AZEC Digital — interne tooling, AI-producten, webervaringen en persoonlijke experimenten.",
     "headerEyebrow": "Projecten",
     "headerTitle": "Alle '{'projecten'}', end-to-end opgeleverd.",
@@ -118,7 +121,7 @@
     "ctaSecondary": "Meer over de studio"
   },
   "contactPage": {
-    "metaTitle": "Contact",
+    "metaTitle": "Contact over je website of automatisatie",
     "metaDescription": "Vertel AZEC Digital waar je op vastloopt. Voor websites, automatisaties, AI en tools op maat.",
     "headerEyebrow": "Contact",
     "headerTitle": "Vertel me waar je '{'op vastloopt.'}'",
@@ -173,7 +176,7 @@
     }
   },
   "aboutPage": {
-    "metaTitle": "Over",
+    "metaTitle": "Over Yannis Bertels",
     "heroEyebrow": "Over",
     "heroIntro": "Softwareontwikkelaar uit Turnhout. Naast mijn werk bij KSE bouw ik met AZEC Digital websites, automatisaties en tools voor bedrijven.",
     "profileEyebrow": "Profiel",
