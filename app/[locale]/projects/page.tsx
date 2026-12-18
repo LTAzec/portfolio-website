@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
 
@@ -9,7 +10,6 @@ import { ProjectGrid } from "@/components/ui/ProjectGrid";
 import { getFeaturedProjects, getOtherProjects } from "@/data/projects";
 import { resolveProjectsCardMedia } from "@/lib/resolve-project-media";
 import { routing } from "@/i18n/routing";
-import { site } from "@/data/site";
 
 export async function generateMetadata({
   params,
@@ -19,8 +19,9 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "projectsPage" });
   return {
-    title: `${t("metaTitle")} — ${site.name}`,
+    title: t("metaTitle"),
     description: t("metaDescription"),
+    alternates: pageAlternates("/projects", locale),
   };
 }
 

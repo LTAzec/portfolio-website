@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
@@ -7,7 +8,6 @@ import { CaseStudy } from "@/components/sections/CaseStudy";
 import { LongFormCaseStudy } from "@/components/case-study/LongFormCaseStudy";
 import { getProjects, projectSlugs } from "@/data/projects";
 import { routing } from "@/i18n/routing";
-import { site } from "@/data/site";
 
 interface PageProps {
   params: Promise<{ locale: string; slug: string }>;
@@ -29,10 +29,11 @@ export async function generateMetadata({
   const project = getProjects(activeLocale).find((p) => p.slug === slug);
   if (!project) return {};
   return {
-    title: `${project.title} — ${site.name}`,
+    title: project.title,
     description: project.tagline,
+    alternates: pageAlternates(`/projects/${slug}`, locale),
     openGraph: {
-      title: `${project.title} — ${site.name}`,
+      title: `${project.title} — AZEC Digital`,
       description: project.tagline,
     },
   };

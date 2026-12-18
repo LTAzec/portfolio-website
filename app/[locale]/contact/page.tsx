@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { Container } from "@/components/layout/Container";
@@ -15,8 +16,9 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "contactPage" });
   return {
-    title: `${t("metaTitle")} — ${site.name}`,
+    title: t("metaTitle"),
     description: t("metaDescription"),
+    alternates: pageAlternates("/contact", locale),
   };
 }
 

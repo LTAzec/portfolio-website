@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { About } from "@/components/sections/About";
@@ -16,8 +17,9 @@ export async function generateMetadata({ params }: HomeProps): Promise<Metadata>
   const title = t("metaTitle");
   const description = t("metaDescription");
   return {
-    title,
+    title: { absolute: `${title} | AZEC Digital` },
     description,
+    alternates: pageAlternates("/", locale),
     openGraph: { title: `${title} — AZEC Digital`, description, siteName: "AZEC Digital", locale: locale === "nl" ? "nl_BE" : "en_US", type: "website" },
     twitter: { card: "summary_large_image", title: `${title} — AZEC Digital`, description },
   };

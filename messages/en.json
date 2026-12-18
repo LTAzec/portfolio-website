@@ -46,19 +46,22 @@
       "title": "Custom websites",
       "description": "A fast, mobile-friendly site that shows what you do and makes it easy for customers to get in touch.",
       "first": "Services, recent work and quote requests",
-      "second": "Add photos and projects yourself"
+      "second": "Add photos and projects yourself",
+      "more": "Explore custom websites"
     },
     "automation": {
       "title": "Workflow automation",
       "description": "Spend less time copying information and chasing enquiries. I connect the tools you already use.",
       "first": "Capture enquiries automatically",
-      "second": "Notifications, follow-ups and reporting"
+      "second": "Notifications, follow-ups and reporting",
+      "more": "Explore workflow automation"
     },
     "custom": {
       "title": "Custom tools & AI",
       "description": "A simple tool built around how you work. I use AI only where it actually helps.",
       "first": "Internal dashboards or request tools",
-      "second": "Find answers in your documents faster"
+      "second": "Find answers in your documents faster",
+      "more": "Explore custom tools and AI"
     }
   },
   "about": {
@@ -103,7 +106,7 @@
     "metaDescription": "AZEC Digital builds websites, automations and custom tools for small businesses in Turnhout and the Kempen."
   },
   "projectsPage": {
-    "metaTitle": "Projects",
+    "metaTitle": "Projects: websites, automation and tools",
     "metaDescription": "All projects by AZEC Digital — internal tooling, AI products, web experiences and personal experiments.",
     "headerEyebrow": "Projects",
     "headerTitle": "All '{'projects'}', shipped end-to-end.",
@@ -118,7 +121,7 @@
     "ctaSecondary": "More about the studio"
   },
   "contactPage": {
-    "metaTitle": "Contact",
+    "metaTitle": "Discuss a website or automation project",
     "metaDescription": "Tell AZEC Digital what you want to improve. Websites, automation, AI and custom tools.",
     "headerEyebrow": "Contact",
     "headerTitle": "Tell me '{'what you want to improve.'}'",
@@ -173,7 +176,7 @@
     }
   },
   "aboutPage": {
-    "metaTitle": "About",
+    "metaTitle": "About Yannis Bertels",
     "heroEyebrow": "About",
     "heroIntro": "Software developer based in Turnhout. Alongside my work at KSE, I build websites, automations and custom tools for businesses through AZEC Digital.",
     "profileEyebrow": "Profile",
