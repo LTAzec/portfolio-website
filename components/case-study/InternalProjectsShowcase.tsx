@@ -62,11 +62,13 @@ interface InternalProjectsShowcaseProps {
 export function InternalProjectsShowcase({
   projects,
   eyebrow,
-  heading = "Four apps, one internship",
-  description = "Four distinct internal tools shipped under the AZ Turnhout brief. Each one solved its own workflow problem — switch tabs to step through them.",
+  heading,
+  description,
 }: InternalProjectsShowcaseProps) {
   const t = useTranslations("common");
   const resolvedEyebrow = eyebrow ?? t("internalProjects");
+  const resolvedHeading = heading ?? t("fourAppsOneInternship");
+  const resolvedDescription = description ?? t("fourAppsDescription");
   const [activeIndex, setActiveIndex] = useState(0);
 
   if (projects.length === 0) return null;
@@ -80,11 +82,11 @@ export function InternalProjectsShowcase({
         <div className="flex max-w-3xl flex-col gap-5">
           <span className="text-eyebrow">{resolvedEyebrow}</span>
           <h2 className="text-balance text-[1.875rem] font-medium leading-[1.1] tracking-[-0.022em] text-foreground sm:text-[2.25rem]">
-            {heading}
+            {resolvedHeading}
           </h2>
-          {description && (
+          {resolvedDescription && (
             <p className="text-pretty text-[16px] leading-[1.7] text-muted sm:text-[17px]">
-              {description}
+              {resolvedDescription}
             </p>
           )}
         </div>
@@ -207,8 +209,8 @@ function ProjectPanel({ project }: { project: InternalProjectWithMedia }) {
           </p>
         </header>
 
-        <NarrativeBlock label="Context" paragraphs={project.context} />
-        <NarrativeBlock label="What was built" paragraphs={project.built} />
+        <NarrativeBlock label={t("contextEyebrow")} paragraphs={project.context} />
+        <NarrativeBlock label={t("whatWasBuilt")} paragraphs={project.built} />
 
         {project.stack.length > 0 && (
           <div className="flex flex-col gap-3">
@@ -324,6 +326,7 @@ function CuratedMediaColumn({
   curated: Curated;
   onOpenImage?: (src: string) => void;
 }) {
+  const t = useTranslations("common");
   const { primary, secondary, hiddenCount } = curated;
 
   return (
@@ -349,9 +352,9 @@ function CuratedMediaColumn({
         <p className="text-eyebrow flex items-center gap-2 text-[10px] tracking-[0.12em] text-muted">
           <span aria-hidden className="h-px w-6 bg-faint" />
           <span>
-            +{" "}
-            {hiddenCount} supporting capture{hiddenCount === 1 ? "" : "s"}{" "}
-            archived internally
+            {hiddenCount === 1
+              ? t("supportingCaptureOne", { count: hiddenCount })
+              : t("supportingCaptureOther", { count: hiddenCount })}
           </span>
         </p>
       )}

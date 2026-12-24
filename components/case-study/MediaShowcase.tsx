@@ -10,6 +10,7 @@ import type {
   EditorialImageRef,
 } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 
 export interface MediaShowcaseProps {
   media: {
@@ -41,6 +42,7 @@ export function MediaShowcase({
   description,
   variant = "default",
 }: MediaShowcaseProps) {
+  const t = useTranslations("common");
   const curated = useMemo(() => curateMedia(media), [media]);
 
   const lightboxImages = useMemo(() => {
@@ -97,8 +99,11 @@ export function MediaShowcase({
             <p className="text-eyebrow mt-6 flex items-center gap-2 text-[10px] tracking-[0.12em] text-muted sm:mt-8">
               <span aria-hidden className="h-px w-6 bg-faint" />
               <span>
-                + {curated.hiddenCount} supporting capture
-                {curated.hiddenCount === 1 ? "" : "s"} archived internally
+                {curated.hiddenCount === 1
+                  ? t("supportingCaptureOne", { count: curated.hiddenCount })
+                  : t("supportingCaptureOther", {
+                      count: curated.hiddenCount,
+                    })}
               </span>
             </p>
           )}
@@ -387,6 +392,7 @@ function VideoTile({
    *  drops the default baseline zoom; "cover" fills the frame. */
   fit?: "cover" | "contain";
 }) {
+  const t = useTranslations("common");
   const isContain = fit === "contain";
   // Portrait surfaces (e.g. the mobile 9/16 loop) shouldn't stretch to the
   // full column width — cap and center so the tile reads like a device card.
@@ -459,12 +465,12 @@ function VideoTile({
           <button
             type="button"
             onClick={() => setMuted((v) => !v)}
-            aria-label={muted ? "Unmute video" : "Mute video"}
+            aria-label={muted ? t("unmuteVideo") : t("muteVideo")}
             aria-pressed={!muted}
             className="ring-highlight absolute right-3 bottom-3 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-white/15 bg-charcoal/65 text-foreground backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-white/25 hover:bg-charcoal-strong/80"
           >
             <span className="sr-only">
-              {muted ? "Unmute video" : "Mute video"}
+              {muted ? t("unmuteVideo") : t("muteVideo")}
             </span>
             {muted ? <SoundOffIcon /> : <SoundOnIcon />}
           </button>
