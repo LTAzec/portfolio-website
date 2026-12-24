@@ -91,24 +91,21 @@ export function LongFormCaseStudy({
   // Per-section label overrides — let each project frame its own narrative.
   const lbl = lf.sectionLabels ?? {};
   const labels = {
-    problemEyebrow: lbl.problem?.eyebrow ?? "The problem",
+    problemEyebrow: lbl.problem?.eyebrow ?? t("theProblem"),
     toolingEyebrow: lbl.tooling?.eyebrow ?? "Tooling",
-    toolingHeading: lbl.tooling?.heading ?? "What was actually built",
+    toolingHeading: lbl.tooling?.heading ?? t("whatWasActuallyBuilt"),
     toolingDescription:
-      lbl.tooling?.description ??
-      "Each module is a single workflow with its own UI, its own permissions, and a strict data contract on the SQL Server back-end.",
-    engineeringEyebrow: lbl.engineering?.eyebrow ?? "Engineering",
-    engineeringHeading: lbl.engineering?.heading ?? "How it holds up",
+      lbl.tooling?.description ?? t("toolingDefaultDescription"),
+    engineeringEyebrow: lbl.engineering?.eyebrow ?? t("engineering"),
+    engineeringHeading: lbl.engineering?.heading ?? t("howItHoldsUp"),
     engineeringDescription:
-      lbl.engineering?.description ??
-      "The non-glamourous parts of internal hospital software — auditability, idempotency, data migration discipline.",
+      lbl.engineering?.description ?? t("engineeringDefaultDescription"),
     showcaseEyebrow: lbl.showcase?.eyebrow ?? "Showcase",
-    showcaseHeading: lbl.showcase?.heading ?? "The system in motion",
+    showcaseHeading: lbl.showcase?.heading ?? t("theSystemInMotion"),
     showcaseDescription:
-      lbl.showcase?.description ??
-      "Real screens and recordings from the running tooling. Sensitive identifiers are redacted; the UI and data flow are otherwise untouched.",
+      lbl.showcase?.description ?? t("showcaseDefaultDescription"),
     resultsEyebrow: lbl.results?.eyebrow ?? t("outcome"),
-    resultsHeading: lbl.results?.heading ?? "What changed",
+    resultsHeading: lbl.results?.heading ?? t("whatChanged"),
     closingEyebrow: lbl.closing?.eyebrow ?? t("note"),
   };
 
