@@ -16,12 +16,16 @@ export async function generateMetadata({ params }: HomeProps): Promise<Metadata>
   const t = await getTranslations({ locale, namespace: "home" });
   const title = t("metaTitle");
   const description = t("metaDescription");
+  const documentTitle =
+    locale === "nl" ? title : `${title} | AZEC Digital`;
+  const socialTitle =
+    locale === "nl" ? title : `${title} — AZEC Digital`;
   return {
-    title: { absolute: `${title} | AZEC Digital` },
+    title: { absolute: documentTitle },
     description,
     alternates: pageAlternates("/", locale),
-    openGraph: { title: `${title} — AZEC Digital`, description, siteName: "AZEC Digital", locale: locale === "nl" ? "nl_BE" : "en_US", type: "website" },
-    twitter: { card: "summary_large_image", title: `${title} — AZEC Digital`, description },
+    openGraph: { title: socialTitle, description, siteName: "AZEC Digital", locale: locale === "nl" ? "nl_BE" : "en_US", type: "website" },
+    twitter: { card: "summary_large_image", title: socialTitle, description },
   };
 }
 export default async function Home({ params }: HomeProps) {

@@ -107,9 +107,9 @@ export function LongFormCaseStudy({
     showcaseDescription:
       lbl.showcase?.description ??
       "Real screens and recordings from the running tooling. Sensitive identifiers are redacted; the UI and data flow are otherwise untouched.",
-    resultsEyebrow: lbl.results?.eyebrow ?? "Outcome",
+    resultsEyebrow: lbl.results?.eyebrow ?? t("outcome"),
     resultsHeading: lbl.results?.heading ?? "What changed",
-    closingEyebrow: lbl.closing?.eyebrow ?? "Note",
+    closingEyebrow: lbl.closing?.eyebrow ?? t("note"),
   };
 
   return (

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageAlternates } from "@/lib/seo";
+import { localizedTitle, pageAlternates } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { Container } from "@/components/layout/Container";
@@ -16,7 +16,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "contactPage" });
   return {
-    title: t("metaTitle"),
+    title: localizedTitle(t("metaTitle"), locale),
     description: t("metaDescription"),
     alternates: pageAlternates("/contact", locale),
   };
@@ -103,6 +103,7 @@ export default async function ContactPage({
         eyebrow={t("headerEyebrow")}
         title={t("headerTitle")}
         subtitle={t("headerSubtitle")}
+        as={locale === "nl" ? "h1" : "h2"}
       />
 
       <section className="pb-20 sm:pb-28">
@@ -124,7 +125,7 @@ export default async function ContactPage({
               <div className="mt-7 space-y-2">
                 <div className="text-eyebrow text-[10px]">{t("basedIn")}</div>
                 <div className="text-[15px] text-foreground">
-                  {site.location} · {t("remote")}
+                  {t("location")} · {t("remote")}
                 </div>
               </div>
 

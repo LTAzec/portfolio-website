@@ -110,10 +110,10 @@ function ProjectRow({ project, index, total, layout }: ProjectRowProps) {
 
           {!isCompact && (
             <dl className="mt-8 grid grid-cols-2 gap-y-5 border-y border-border py-5 sm:grid-cols-3 sm:gap-x-6">
-              <MetaItem label="Role" value={project.role ?? "—"} />
-              <MetaItem label="Year" value={String(project.year)} />
+              <MetaItem label={t("role")} value={project.role ?? "—"} />
+              <MetaItem label={t("year")} value={String(project.year)} />
               <MetaItem
-                label="Stack"
+                label={t("stack")}
                 value={project.stack.slice(0, 3).join(" · ")}
               />
             </dl>
@@ -126,7 +126,7 @@ function ProjectRow({ project, index, total, layout }: ProjectRowProps) {
           {!isCompact && project.highlights?.[0] && (
             <div className="mt-6 flex gap-4">
               <span className="text-eyebrow w-16 shrink-0 pt-0.5 text-[10px]">
-                Result
+                {t("result")}
               </span>
               <span className="text-sm leading-relaxed text-foreground">
                 {project.highlights[0]}

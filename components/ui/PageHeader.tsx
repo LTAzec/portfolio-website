@@ -10,6 +10,8 @@ interface PageHeaderProps {
   title: string;
   /** Optional supporting paragraph. */
   subtitle?: string;
+  /** Use h1 on locale pages that need a single page heading. */
+  as?: "h1" | "h2";
 }
 
 /**

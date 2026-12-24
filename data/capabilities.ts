@@ -40,7 +40,7 @@ export const capabilities: Capability[] = [
       "SQL Server",
       "PostgreSQL",
       "Prisma ORM",
-      "REST APIs",
+      loc("REST APIs", "REST-API's"),
     ],
   },
   {
@@ -49,7 +49,12 @@ export const capabilities: Capability[] = [
       "Small scripts, internal CLIs and the quiet infrastructure that compounds — Git workflows, PowerShell utilities, idempotent migrations.",
       "Kleine scripts, interne CLI's en de stille infrastructuur die zich opstapelt — Git-workflows, PowerShell-tools, idempotente migraties.",
     ),
-    items: ["PowerShell", "Git / GitHub", "CLI scripts", "Migrations"],
+    items: [
+      "PowerShell",
+      "Git / GitHub",
+      loc("CLI scripts", "CLI-scripts"),
+      loc("Migrations", "Migraties"),
+    ],
   },
   {
     title: loc("AI & APIs", "AI & API's"),
@@ -57,6 +62,11 @@ export const capabilities: Capability[] = [
       "LLM-powered features shipped into real products — structured tool use, voice agents, prompt design and the glue around third-party APIs.",
       "LLM-functies opgeleverd in échte producten — gestructureerde tool use, voice-agents, promptontwerp en de lijm rond externe API's.",
     ),
-    items: ["OpenAI API", "LLM tool use", "Voice agents", "Prompt design"],
+    items: [
+      "OpenAI API",
+      loc("LLM tool use", "LLM-tools"),
+      loc("Voice agents", "Spraakassistenten"),
+      loc("Prompt design", "Promptontwerp"),
+    ],
   },
 ];

@@ -292,6 +292,12 @@ export interface ProjectCaseStudy {
 export interface Project {
   slug: string;
   title: string;
+  /** Optional page H1 when it should differ from the card title. */
+  heading?: string;
+  /** Optional document title, used as-is when it already includes the brand. */
+  seoTitle?: string;
+  /** Optional meta description for the case-study page. */
+  seoDescription?: string;
   tagline: string;
   description: string;
   role?: string;

@@ -11,6 +11,7 @@ import type {
 } from "@/lib/types";
 import { ImageLightbox } from "./ImageLightbox";
 import { cn } from "@/lib/utils";
+import { useTranslations } from "next-intl";
 
 export interface InternalProjectWithMedia extends InternalProject {
   discoveredMedia: {
@@ -60,10 +61,12 @@ interface InternalProjectsShowcaseProps {
  */
 export function InternalProjectsShowcase({
   projects,
-  eyebrow = "Internal projects",
+  eyebrow,
   heading = "Four apps, one internship",
   description = "Four distinct internal tools shipped under the AZ Turnhout brief. Each one solved its own workflow problem — switch tabs to step through them.",
 }: InternalProjectsShowcaseProps) {
+  const t = useTranslations("common");
+  const resolvedEyebrow = eyebrow ?? t("internalProjects");
   const [activeIndex, setActiveIndex] = useState(0);
 
   if (projects.length === 0) return null;
@@ -75,7 +78,7 @@ export function InternalProjectsShowcase({
       <Container>
         {/* Section header */}
         <div className="flex max-w-3xl flex-col gap-5">
-          <span className="text-eyebrow">{eyebrow}</span>
+          <span className="text-eyebrow">{resolvedEyebrow}</span>
           <h2 className="text-balance text-[1.875rem] font-medium leading-[1.1] tracking-[-0.022em] text-foreground sm:text-[2.25rem]">
             {heading}
           </h2>
@@ -89,7 +92,7 @@ export function InternalProjectsShowcase({
         {/* Tab strip */}
         <div
           role="tablist"
-          aria-label="Internal projects"
+          aria-label={resolvedEyebrow}
           className="mt-12 -mx-6 flex gap-1 overflow-x-auto border-b border-border px-6 [-ms-overflow-style:none] [scrollbar-width:none] sm:-mx-8 sm:gap-2 sm:px-8 lg:-mx-10 lg:px-10 [&::-webkit-scrollbar]:hidden"
         >
           {projects.map((p, i) => {
@@ -153,6 +156,7 @@ export function InternalProjectsShowcase({
    ────────────────────────────────────────────────────────────── */
 
 function ProjectPanel({ project }: { project: InternalProjectWithMedia }) {
+  const t = useTranslations("common");
   const curated = curateMedia(project.discoveredMedia);
 
   // All curated images in display order — used as the lightbox playlist so
@@ -208,7 +212,7 @@ function ProjectPanel({ project }: { project: InternalProjectWithMedia }) {
 
         {project.stack.length > 0 && (
           <div className="flex flex-col gap-3">
-            <span className="text-eyebrow text-[10px]">Stack</span>
+            <span className="text-eyebrow text-[10px]">{t("stack")}</span>
             <div className="flex flex-wrap gap-1.5">
               {project.stack.map((tech) => (
                 <Tag key={tech}>{tech}</Tag>
@@ -218,7 +222,7 @@ function ProjectPanel({ project }: { project: InternalProjectWithMedia }) {
         )}
 
         {project.results.length > 0 && (
-          <NarrativeBlock label="Outcome" paragraphs={project.results} />
+          <NarrativeBlock label={t("outcome")} paragraphs={project.results} />
         )}
       </div>
 
