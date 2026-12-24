@@ -4,6 +4,7 @@ import { Container } from "@/components/layout/Container";
 import { ProjectMediaFrame } from "@/components/ui/ProjectMedia";
 import { Tag } from "@/components/ui/Tag";
 import type { Project } from "@/lib/types";
+import { useTranslations } from "next-intl";
 
 interface CaseStudyProps {
   project: Project;
@@ -24,6 +25,7 @@ interface CaseStudyProps {
  *   9. Bottom back link
  */
 export function CaseStudy({ project, nextProject }: CaseStudyProps) {
+  const t = useTranslations("common");
   const cs = project.caseStudy;
 
   return (
@@ -50,13 +52,13 @@ export function CaseStudy({ project, nextProject }: CaseStudyProps) {
       <section className="pt-10 pb-14 sm:pt-14 sm:pb-20">
         <Container>
           <span className="text-eyebrow flex items-center gap-3">
-            <span className="text-accent">Case study</span>
+            <span className="text-accent">{t("caseStudy")}</span>
             <span className="h-px w-6 bg-faint" />
             <span>{project.year}</span>
           </span>
 
           <h1 className="mt-6 text-balance text-[2.5rem] font-medium leading-[1.05] tracking-[-0.025em] text-foreground sm:text-[3.5rem] lg:text-[4.5rem] lg:leading-[1.02]">
-            {project.title}
+            {project.heading ?? project.title}
           </h1>
 
           <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
@@ -69,13 +71,13 @@ export function CaseStudy({ project, nextProject }: CaseStudyProps) {
       <section className="border-y border-border py-7">
         <Container>
           <dl className="grid grid-cols-2 gap-y-5 sm:grid-cols-4 sm:gap-x-8">
-            <MetaItem label="Role" value={project.role ?? "—"} />
-            <MetaItem label="Year" value={String(project.year)} />
+            <MetaItem label={t("role")} value={project.role ?? "—"} />
+            <MetaItem label={t("year")} value={String(project.year)} />
             <MetaItem
-              label="Stack"
+              label={t("stack")}
               value={project.stack.slice(0, 3).join(" · ")}
             />
-            <MetaItem label="Status" value={statusLabel(project.status)} />
+            <MetaItem label="Status" value={statusLabel(project.status, t)} />
           </dl>
         </Container>
       </section>
@@ -99,7 +101,7 @@ export function CaseStudy({ project, nextProject }: CaseStudyProps) {
       <CaseBlock label="Overview" content={cs?.overview ?? project.description} />
       <CaseBlock label="Problem" content={cs?.problem ?? "Case study content coming soon."} />
       <CaseBlock label="Solution" content={cs?.solution ?? "Case study content coming soon."} />
-      <CaseBlock label="Result" content={cs?.result ?? project.highlights?.[0] ?? "Coming soon."} />
+      <CaseBlock label={t("result")} content={cs?.result ?? project.highlights?.[0] ?? "Coming soon."} />
 
       {/* ── Highlights ─────────────────────────────────────────── */}
       {project.highlights && project.highlights.length > 0 && (
@@ -228,12 +230,15 @@ function MetaItem({ label, value }: { label: string; value: string }) {
   );
 }
 
-function statusLabel(status: Project["status"]): string {
-  const map: Record<Project["status"], string> = {
-    live: "Live",
-    "in-progress": "In progress",
-    private: "Private",
-    concept: "Concept",
+function statusLabel(
+  status: Project["status"],
+  t: ReturnType<typeof useTranslations>,
+): string {
+  const keys: Record<Project["status"], string> = {
+    live: "live",
+    "in-progress": "inProgress",
+    private: "private",
+    concept: "concept",
   };
-  return map[status];
+  return t(`status.${keys[status]}`);
 }

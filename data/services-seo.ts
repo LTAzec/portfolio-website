@@ -14,10 +14,10 @@ export function isServiceSlug(slug: string): slug is ServiceSlug {
 export const serviceCopy = {
   "nl": {
     "websites": {
-      "heading": "Websites op maat",
+      "heading": "Websites op maat in Turnhout en de Kempen",
       "intro": "Een website op maat die meteen duidelijk maakt wat je doet en hoe klanten je bereiken. Voor zelfstandigen en kleine bedrijven in Turnhout en de Kempen.",
-      "title": "Websites op maat",
-      "description": "AZEC Digital bouwt websites op maat voor zelfstandigen in Turnhout en de Kempen. Met ruimte voor je realisaties, aanvragen en optioneel een CMS.",
+      "title": "Website laten maken met CMS in Turnhout | AZEC Digital",
+      "description": "Een snelle website op maat die duidelijk maakt wat je doet en hoe klanten je bereiken. Wil je zelf foto’s of projecten aanpassen? Dan voorzie ik een CMS.",
       "sections": [
         [
           "Een website die werk oplevert",
@@ -36,8 +36,8 @@ export const serviceCopy = {
     "automation": {
       "heading": "Werkprocessen automatiseren in de Kempen",
       "intro": "Elke week dezelfde gegevens overtypen, mails doorsturen of afspraken najagen? Vanuit Turnhout help ik zelfstandigen en kleine bedrijven die stappen automatiseren.",
-      "title": "Automatisatie voor zelfstandigen in Turnhout",
-      "description": "Laat terugkerend werk automatiseren: aanvragen verzamelen, opvolging voorbereiden en gegevens tussen je bestaande tools laten doorstromen.",
+      "title": "Automatisatie voor zelfstandigen in de Kempen | AZEC Digital",
+      "description": "Minder overtypen en minder aanvragen die blijven liggen. Ik koppel de tools die je al gebruikt, zodat terugkerend werk vanzelf loopt.",
       "sections": [
         [
           "Begin bij één taak die vaak terugkomt",
@@ -60,8 +60,8 @@ export const serviceCopy = {
     "ai": {
       "heading": "AI en software op maat in Turnhout",
       "intro": "Heb je een taak waarvoor standaardsoftware net niet past? Ik bouw een tool rond je manier van werken, met AI waar dat echt iets oplevert.",
-      "title": "AI-integratie en software op maat in Turnhout",
-      "description": "Een dashboard, documentzoeker of AI-koppeling op maat voor je bedrijf in Turnhout of de Kempen. Start met één concreet probleem.",
+      "title": "Tools op maat en AI voor je bedrijf | AZEC Digital",
+      "description": "Een dashboard, een documentzoeker of een kleine tool rond jouw manier van werken. Ik gebruik AI alleen waar het echt iets oplevert.",
       "sections": [
         [
           "AI voor werk met tekst en documenten",

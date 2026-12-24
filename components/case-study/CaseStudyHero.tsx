@@ -26,8 +26,9 @@ interface CaseStudyHeroProps {
  * is only responsible for layout composition, not image rendering.
  */
 export function CaseStudyHero({ project }: CaseStudyHeroProps) {
+  const t = useTranslations("common");
   const lf = project.caseStudy?.longForm;
-  const status = statusLabel(project.status);
+  const status = statusLabel(project.status, t);
   const isSplit = lf?.heroLayout === "split";
   const heroMedia = lf?.heroMedia;
 
@@ -57,10 +58,10 @@ export function CaseStudyHero({ project }: CaseStudyHeroProps) {
       <section className="border-y border-border py-7">
         <Container>
           <dl className="grid grid-cols-2 gap-y-5 sm:grid-cols-4 sm:gap-x-8">
-            <MetaItem label="Role" value={project.role ?? "—"} />
-            <MetaItem label="Year" value={String(project.year)} />
+            <MetaItem label={t("role")} value={project.role ?? "—"} />
+            <MetaItem label={t("year")} value={String(project.year)} />
             <MetaItem
-              label="Stack"
+              label={t("stack")}
               value={project.stack.slice(0, 3).join(" · ")}
             />
             <MetaItem label="Status" value={status} />
@@ -115,13 +116,13 @@ function TitleContent({ project }: { project: Project }) {
     <>
       <Reveal>
         <span className="text-eyebrow flex items-center gap-3">
-          <span className="text-accent">Case study</span>
+          <span className="text-accent">{t("caseStudy")}</span>
           <span className="h-px w-6 bg-faint" />
           <span>{project.year}</span>
           {project.status === "private" && (
             <>
               <span className="h-px w-6 bg-faint" />
-              <span className="text-muted">Internal · Private</span>
+              <span className="text-muted">{t("internalPrivate")}</span>
             </>
           )}
         </span>
@@ -129,7 +130,7 @@ function TitleContent({ project }: { project: Project }) {
 
       <Reveal delay={80}>
         <h1 className="mt-6 text-balance text-[2.5rem] font-medium leading-[1.05] tracking-[-0.025em] text-foreground sm:text-[3.5rem] lg:text-[4.5rem] lg:leading-[1.02]">
-          {project.title}
+          {project.heading ?? project.title}
         </h1>
       </Reveal>
 
@@ -194,12 +195,15 @@ function MetaItem({ label, value }: { label: string; value: string }) {
   );
 }
 
-function statusLabel(status: Project["status"]): string {
-  const map: Record<Project["status"], string> = {
-    live: "Live",
-    "in-progress": "In progress",
-    private: "Private",
-    concept: "Concept",
+function statusLabel(
+  status: Project["status"],
+  t: ReturnType<typeof useTranslations>,
+): string {
+  const keys: Record<Project["status"], string> = {
+    live: "live",
+    "in-progress": "inProgress",
+    private: "private",
+    concept: "concept",
   };
-  return map[status];
+  return t(`status.${keys[status]}`);
 }

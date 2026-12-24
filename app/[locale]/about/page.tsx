@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageAlternates } from "@/lib/seo";
+import { localizedTitle, pageAlternates } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
 
@@ -29,7 +29,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "aboutPage" });
   return {
-    title: t("metaTitle"),
+    title: localizedTitle(t("metaTitle"), locale),
     description: t("metaDescription"),
     alternates: pageAlternates("/about", locale),
   };
@@ -71,10 +71,10 @@ export default async function AboutPage({
       <AboutHero
         index="02"
         eyebrow={t("heroEyebrow")}
-        title={site.founder}
+        title={t("heroTitle")}
         chips={chips}
         intro={t("heroIntro")}
-        availability={`${site.location} · ${site.availability}`}
+        availability={t("availability")}
         portrait={{
           src: "/portrait/yannis.jpg",
           alt: `${site.founder} — portrait`,

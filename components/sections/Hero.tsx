@@ -1,4 +1,4 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Container } from "@/components/layout/Container";
 import {
@@ -7,17 +7,20 @@ import {
 } from "@/components/sections/HeroVisual";
 import { Button } from "@/components/ui/Button";
 import { site } from "@/data/site";
+import { cn } from "@/lib/utils";
 
 /**
  * Editorial hero — minimal, brand-led.
- * Two layouts: mobile flex column + desktop 7/5 grid. Shared content
- * blocks defined once as local JSX vars.
+ * Shared copy is rendered once so the page has a single H1. The mobile
+ * and desktop visuals still swap at the lg breakpoint.
  *
  * CTAs link to contact and the services section via locale-aware
  * links so the active language is preserved on navigation.
  */
 export function Hero() {
   const t = useTranslations("hero");
+  const locale = useLocale();
+  const isNl = locale === "nl";
 
   const eyebrow = (
     <span className="text-eyebrow flex items-center gap-3">
@@ -28,8 +31,15 @@ export function Hero() {
   );
 
   const headline = (
-    <h1 className="text-balance text-[2.75rem] font-medium leading-[1.02] tracking-[-0.035em] text-foreground sm:text-[4rem] lg:text-[5rem] lg:leading-[1]">
-      AZEC Digital
+    <h1
+      className={cn(
+        "text-balance font-medium tracking-[-0.035em] text-foreground",
+        isNl
+          ? "text-[2.15rem] leading-[1.08] sm:text-[3rem] lg:text-[3.35rem] lg:leading-[1.05]"
+          : "text-[2.75rem] leading-[1.02] sm:text-[4rem] lg:text-[5rem] lg:leading-[1]",
+      )}
+    >
+      {t("headline")}
     </h1>
   );
 
@@ -75,24 +85,18 @@ export function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden">
       <Container className="relative pt-16 pb-16 sm:pt-24 sm:pb-24 lg:pt-32 lg:pb-32">
-        <div className="flex flex-col gap-7 lg:hidden">
-          {eyebrow}
-          {headline}
-          {subtitle}
-          {ctas}
-          <HeroVisualMobile />
-          {availability}
-        </div>
-
-        <div className="hidden lg:grid lg:grid-cols-12 lg:items-center lg:gap-20">
-          <div className="flex flex-col gap-8 lg:col-span-7">
+        <div className="flex flex-col gap-7 lg:grid lg:grid-cols-12 lg:items-center lg:gap-20">
+          <div className="flex flex-col gap-7 lg:col-span-7 lg:gap-8">
             {eyebrow}
             {headline}
             {subtitle}
             {ctas}
+            <div className="lg:hidden">
+              <HeroVisualMobile />
+            </div>
             {availability}
           </div>
-          <div className="lg:col-span-5">
+          <div className="hidden lg:col-span-5 lg:block">
             <HeroVisual />
           </div>
         </div>

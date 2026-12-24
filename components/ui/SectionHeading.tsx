@@ -11,6 +11,8 @@ interface SectionHeadingProps {
   subtitle?: string;
   align?: "left" | "center";
   className?: string;
+  /** Page-level headers can render as h1; sections stay h2. */
+  as?: "h1" | "h2";
 }
 
 /**
@@ -29,6 +31,7 @@ export function SectionHeading({
   subtitle,
   align = "left",
   className,
+  as: HeadingTag = "h2",
 }: SectionHeadingProps) {
   const alignment =
     align === "center" ? "items-center text-center" : "items-start text-left";
@@ -43,9 +46,9 @@ export function SectionHeading({
         </span>
       )}
 
-      <h2 className="max-w-3xl text-balance text-3xl font-medium tracking-[-0.02em] text-foreground sm:text-4xl lg:text-[2.75rem] lg:leading-[1.1]">
+      <HeadingTag className="max-w-3xl text-balance text-3xl font-medium tracking-[-0.02em] text-foreground sm:text-4xl lg:text-[2.75rem] lg:leading-[1.1]">
         {renderTitle(title)}
-      </h2>
+      </HeadingTag>
 
       {subtitle && (
         <p className="max-w-2xl text-pretty text-base leading-relaxed text-muted">

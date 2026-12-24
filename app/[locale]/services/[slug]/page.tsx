@@ -7,7 +7,7 @@ import { WebsiteCases } from "@/components/sections/WebsiteCases";
 import { CTASection } from "@/components/ui/CTASection";
 import { isServiceSlug, serviceCopy, serviceSlugs } from "@/data/services-seo";
 import { Link } from "@/i18n/navigation";
-import { localizedPath, pageAlternates } from "@/lib/seo";
+import { localizedPath, localizedTitle, pageAlternates } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 export const dynamicParams = false;
@@ -20,9 +20,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
   if (!isServiceSlug(slug)) return {};
   const { title, description } = serviceCopy[locale === "nl" ? "nl" : "en"][slug];
-  const socialTitle = `${title} | AZEC Digital`;
+  const socialTitle = locale === "nl" ? title : `${title} | AZEC Digital`;
   return {
-    title,
+    title: localizedTitle(title, locale),
     description,
     alternates: pageAlternates(`/services/${slug}`, locale),
     openGraph: { title: socialTitle, description, siteName: "AZEC Digital", locale: locale === "nl" ? "nl_BE" : "en_US", type: "website" },

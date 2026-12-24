@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageAlternates } from "@/lib/seo";
+import { localizedTitle, pageAlternates } from "@/lib/seo";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
 
@@ -19,7 +19,7 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "projectsPage" });
   return {
-    title: t("metaTitle"),
+    title: localizedTitle(t("metaTitle"), locale),
     description: t("metaDescription"),
     alternates: pageAlternates("/projects", locale),
   };
@@ -49,6 +49,7 @@ export default async function ProjectsPage({
         eyebrow={t("headerEyebrow")}
         title={t("headerTitle")}
         subtitle={t("headerSubtitle")}
+        as={locale === "nl" ? "h1" : "h2"}
       />
 
       {/* Featured projects */}
@@ -61,7 +62,10 @@ export default async function ProjectsPage({
             </span>
             <span className="text-faint">
               {t("entries", {
-                count: String(featuredProjects.length).padStart(2, "0"),
+                count:
+                  locale === "nl"
+                    ? String(featuredProjects.length)
+                    : String(featuredProjects.length).padStart(2, "0"),
               })}
             </span>
           </div>
@@ -80,7 +84,10 @@ export default async function ProjectsPage({
               <span>{t("otherWork")}</span>
               <span className="text-faint">
                 {t("entries", {
-                  count: String(otherProjects.length).padStart(2, "0"),
+                  count:
+                    locale === "nl"
+                      ? String(otherProjects.length)
+                      : String(otherProjects.length).padStart(2, "0"),
                 })}
               </span>
             </div>

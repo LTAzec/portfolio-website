@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageAlternates } from "@/lib/seo";
+import { localizedTitle, pageAlternates } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
@@ -28,13 +28,15 @@ export async function generateMetadata({
     : routing.defaultLocale;
   const project = getProjects(activeLocale).find((p) => p.slug === slug);
   if (!project) return {};
+  const title = project.seoTitle ?? project.title;
+  const description = project.seoDescription ?? project.tagline;
   return {
-    title: project.title,
-    description: project.tagline,
+    title: project.seoTitle ? localizedTitle(project.seoTitle, locale) : title,
+    description,
     alternates: pageAlternates(`/projects/${slug}`, locale),
     openGraph: {
-      title: `${project.title} — AZEC Digital`,
-      description: project.tagline,
+      title: project.seoTitle ?? `${project.title} — AZEC Digital`,
+      description,
     },
   };
 }

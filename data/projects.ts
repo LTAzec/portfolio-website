@@ -41,6 +41,15 @@ const baseProjects: Project[] = [
   {
     slug: "bsmetallic",
     title: loc("BSMetallic", "BSMetallic"),
+    heading: loc("BSMetallic", "Website voor BSMetallic"),
+    seoTitle: loc(
+      "BSMetallic",
+      "Website BSMetallic voor metaalmaatwerk: case | AZEC Digital",
+    ),
+    seoDescription: loc(
+      "Premium website for custom metalwork.",
+      "Hoe ik voor BSMetallic een website bouwde waarin grote foto’s van het metaalmaatwerk centraal staan, met aparte pagina’s per realisatie. Bekijk de case.",
+    ),
     tagline: loc(
       "Premium website for custom metalwork.",
       "Premium website voor maatwerk in metaal.",
@@ -49,7 +58,7 @@ const baseProjects: Project[] = [
       "A complete design and development project for BSMetallic — an editorial, photography-led website that brings custom metalwork, completed projects, contact and moderated customer reviews together in one production-ready platform.",
       "Een volledig ontwerp- en ontwikkeltraject voor BSMetallic — een editoriale, fotografiegedreven website die metaalmaatwerk, realisaties, contact en gemodereerde klantreviews samenbrengt in één productieklare omgeving.",
     ),
-    role: loc("Designer & Developer", "Designer & Developer"),
+    role: loc("Designer & Developer", "Designer en ontwikkelaar"),
     year: 2026,
     stack: [
       "Next.js",
@@ -207,7 +216,7 @@ const baseProjects: Project[] = [
               "Een volledige digitale thuis voor BSMetallic",
             ),
           },
-          closing: { eyebrow: loc("Live", "Live") },
+          closing: { eyebrow: loc("Live", "Online") },
         },
         context: locArr(
           [
@@ -339,7 +348,7 @@ const baseProjects: Project[] = [
       "A focused suite of internal tools around the AZ Turnhout pharmacy compounding workflow — a SQL Server back-end with a repository layer of stored procedures, a Python pipeline that migrates legacy FileMaker data into the new schema, and an internal CLI for AD-bound Microsoft 365 license management.",
       "Een gerichte set interne tools rond het bereidingsproces van de apotheek van AZ Turnhout — een SQL Server-backend met een repository-laag van stored procedures, een Python-pipeline die de oude FileMaker-data naar het nieuwe schema migreert, en een interne CLI voor Microsoft 365-licentiebeheer gekoppeld aan Active Directory.",
     ),
-    role: "Developer",
+    role: loc("Developer", "Ontwikkelaar"),
     year: 2025,
     stack: [
       "Next.js",
@@ -393,7 +402,10 @@ const baseProjects: Project[] = [
          Long-form editorial layout
          ────────────────────────────────────────────────────────── */
       longForm: {
-        contextTags: ["Internal", "Healthcare", "Belgium", "Pharmacy compounding"],
+        contextTags: locArr(
+          ["Internal", "Healthcare", "Belgium", "Pharmacy compounding"],
+          ["Intern", "Healthcare", "België", "Pharmacy compounding"],
+        ),
 
         heroMedia: {
           kind: "video",
@@ -664,7 +676,7 @@ const baseProjects: Project[] = [
             name: "Voorraadbeheer",
             tagline:
               "Pharmacy compounding logbook — preparation records, stamdata and inventory in a single auditable system.",
-            status: "Live · Internal",
+            status: loc("Live · Internal", "Online · Intern"),
             context: [
               "The daily-driver app for the AZ Turnhout pharmacy compounding team. Every batch of patient-specific oncology mixtures is recorded here — teller, lot number, preparation date, product, method, solvent — and the same data feeds the audit trail and the inventory view.",
               "Replaces a long-lived FileMaker setup that had grown to the edge of its lifespan. Same vocabulary as the paper rhythm the team already uses, so the switch felt like a tooling upgrade, not a process change.",
@@ -693,7 +705,7 @@ const baseProjects: Project[] = [
             name: "Installer tool",
             tagline:
               "Guided endpoint installer for the standard AZT software baseline — same workflow, same result, every machine.",
-            status: "Live · Internal",
+            status: loc("Live · Internal", "Online · Intern"),
             context: [
               "New endpoints used to be provisioned through a tribal-knowledge runbook of PowerShell steps that were easy to skip or run out of order. The result varied depending on who ran them.",
               "The brief was to wrap the existing baseline into a guided installer with clear progress feedback, so any IT staff member could run it the same way.",
@@ -715,7 +727,7 @@ const baseProjects: Project[] = [
             name: "LicentieTool",
             tagline:
               "AD-bound Microsoft 365 licence management — pick a computer, see its current group memberships, mutate with a preview step.",
-            status: "Live · Internal",
+            status: loc("Live · Internal", "Online · Intern"),
             context: [
               "Microsoft 365 licences at AZ Turnhout are bound to computer objects in AD via AG_* / MG_* security groups. Manual maintenance through native admin tools was slow and error-prone — easy to add the wrong group or forget to remove an old one.",
               "The brief was a small interactive PowerShell tool that turned the click-path into a typed command with a preview-and-confirm safety net.",
@@ -737,7 +749,7 @@ const baseProjects: Project[] = [
             name: "Service Desk Dashboard",
             tagline:
               "Internal IT dashboard — current incident queue, recent resolutions, system health, built on the same component vocabulary as the rest of the suite.",
-            status: "Live · Internal",
+            status: loc("Live · Internal", "Online · Intern"),
             context: [
               "Support staff at AZ Turnhout were jumping between several admin consoles to see what was happening. None of them rolled up into a single view, so 'how busy are we right now?' was a question without a quick answer.",
               "The dashboard pulls the moving parts onto one screen — current queue, recent activity, the metrics that matter for daily standups.",
@@ -771,7 +783,7 @@ const baseProjects: Project[] = [
       "Aria — short for Adaptive Residential Intelligence Architecture — is a personal AI runtime built around voice-first interaction, modular skills and structured tool use. Not a chatbot, but a small ecosystem designed to grow into a residential intelligence layer over time.",
       "Aria — kort voor Adaptive Residential Intelligence Architecture — is een persoonlijke AI-runtime gebouwd rond voice-first interactie, modulaire skills en gestructureerde tool use. Geen chatbot, maar een klein ecosysteem dat na verloop van tijd moet uitgroeien tot een intelligentielaag voor in huis.",
     ),
-    role: "Creator",
+    role: loc("Creator", "Maker"),
     year: 2025,
     stack: [
       "TypeScript",
@@ -888,7 +900,7 @@ const baseProjects: Project[] = [
             eyebrow: "Learnings",
             heading: "What this is teaching me",
           },
-          closing: { eyebrow: "Note" },
+          closing: { eyebrow: loc("Note", "Noot") },
         },
 
         /* ── 2. Context ────────────────────────────────────────── */
@@ -989,6 +1001,15 @@ const baseProjects: Project[] = [
   {
     slug: "jansen-car-detailing",
     title: loc("Jansen Car Detailing", "Jansen Car Detailing"),
+    heading: loc("Jansen Car Detailing", "Website voor Jansen Car Detailing"),
+    seoTitle: loc(
+      "Jansen Car Detailing",
+      "Website Jansen Car Detailing: case | AZEC Digital",
+    ),
+    seoDescription: loc(
+      "A premium marketing site for a local detailing studio.",
+      "Hoe ik voor Jansen Car Detailing een mobiele website bouwde die de behandelingen toont en bezoekers vlot naar een offerteaanvraag leidt. Bekijk de case.",
+    ),
     tagline: loc(
       "A premium marketing site for a local detailing studio.",
       "Een premium marketingsite voor een lokale detailingstudio.",
@@ -997,7 +1018,7 @@ const baseProjects: Project[] = [
       "A modern, conversion-focused website for Jansen Car Detailing — clear service presentation, polished mobile experience, and content that's easy for the owner to maintain. Built to feel as premium as the work.",
       "Een moderne, conversiegerichte website voor Jansen Car Detailing — heldere dienstpresentatie, een verzorgde mobiele ervaring en content die de eigenaar makkelijk zelf bijhoudt. Gebouwd om net zo premium aan te voelen als het werk zelf.",
     ),
-    role: "Developer & Designer",
+    role: loc("Developer & Designer", "Ontwikkelaar en designer"),
     year: 2025,
     stack: ["Next.js", "TypeScript", "Tailwind"],
     highlights: locArr(
@@ -1042,7 +1063,10 @@ const baseProjects: Project[] = [
          Long-form editorial layout — premium frontend / client showcase
          ────────────────────────────────────────────────────────── */
       longForm: {
-        contextTags: ["Client work", "Marketing site", "Automotive", "Belgium"],
+        contextTags: locArr(
+          ["Client work", "Marketing site", "Automotive", "Belgium"],
+          ["Client work", "Marketing site", "Automotive", "België"],
+        ),
 
         heroMedia: {
           kind: "video",
@@ -1076,10 +1100,10 @@ const baseProjects: Project[] = [
               "Captures from the live build across desktop and mobile. Click any image to open it fullscreen.",
           },
           results: {
-            eyebrow: "Outcome",
+            eyebrow: loc("Outcome", "Resultaat"),
             heading: "What changed after launch",
           },
-          closing: { eyebrow: "Note" },
+          closing: { eyebrow: loc("Note", "Noot") },
         },
 
         /* ── 2. Context ────────────────────────────────────────── */
@@ -1193,7 +1217,7 @@ const baseProjects: Project[] = [
       "A small web tool I built for my own climbing — six inputs in (level, current grade, target grade, training days, goal, optional injuries), one structured weekly plan out. Practical sport tech, not a SaaS, not a metric chart.",
       "Een kleine webtool die ik voor mijn eigen klimmen bouwde — zes invoervelden in (niveau, huidige graad, doelgraad, trainingsdagen, doel, optionele blessures), één gestructureerd weekschema uit. Praktische sporttech, geen SaaS, geen grafiek met cijfers.",
     ),
-    role: "Creator",
+    role: loc("Creator", "Maker"),
     year: 2025,
     stack: ["React", "TypeScript", "Tailwind", "Vercel"],
     highlights: locArr(
@@ -1347,7 +1371,7 @@ const baseProjects: Project[] = [
             eyebrow: "Learnings",
             heading: "What this taught me",
           },
-          closing: { eyebrow: "Note" },
+          closing: { eyebrow: loc("Note", "Noot") },
         },
 
         /* ── 2. Context ────────────────────────────────────────── */
@@ -1457,7 +1481,7 @@ const baseProjects: Project[] = [
       "BoulderBuddy is a full-stack platform for indoor bouldering — a Next.js admin/backend and an Expo/React Native mobile app sharing a single Prisma/PostgreSQL schema. Auth + role-based access, gym → wall → sector → boulder content model, route interactions, media, likes and comments, with a demo dataset of real climbing media.",
       "BoulderBuddy is een full-stack platform voor indoor bouldering — een Next.js-admin/backend en een mobiele Expo/React Native-app die één Prisma/PostgreSQL-schema delen. Authenticatie + rolgebaseerde toegang, een gym → muur → sector → boulder-datamodel, route-interacties, media, likes en reacties, met een demodataset vol echte klimmedia.",
     ),
-    role: "Creator",
+    role: loc("Creator", "Maker"),
     year: 2025,
     stack: [
       "Next.js",
@@ -1494,7 +1518,7 @@ const baseProjects: Project[] = [
         "BoulderBuddy — backend / admin demo",
         "BoulderBuddy — backend-/admin-demo",
       ),
-      label: "admin / backend",
+      label: loc("admin / backend", "beheer / backend"),
     },
     cardMediaSecondary: {
       type: "video",
@@ -1503,7 +1527,7 @@ const baseProjects: Project[] = [
         "BoulderBuddy — mobile app demo",
         "BoulderBuddy — demo mobiele app",
       ),
-      label: "mobile app",
+      label: loc("mobile app", "mobiele app"),
     },
     caseStudy: {
       overview: loc(
@@ -1547,7 +1571,7 @@ const baseProjects: Project[] = [
           ),
           caption: loc(
             "BoulderBuddy · admin / backend walk-through",
-            "BoulderBuddy · rondleiding admin / backend",
+            "BoulderBuddy · rondleiding beheer / backend",
           ),
           // Show the full backend recording in its native aspect — no crop,
           // no baseline zoom — the hero frame hugs the 16/9 video.

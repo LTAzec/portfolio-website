@@ -1,4 +1,7 @@
+"use client";
+
 import type { CSSProperties } from "react";
+import { useTranslations } from "next-intl";
 import { AzecIcon } from "@/components/brand/AzecIcon";
 import { cn } from "@/lib/utils";
 
@@ -32,6 +35,7 @@ import { cn } from "@/lib/utils";
    Mobile — compact orbital system, ~340px tall
    ────────────────────────────────────────────────────────────── */
 export function HeroVisualMobile() {
+  const chips = useMobileChips();
   return (
     <div
       aria-hidden
@@ -56,7 +60,7 @@ export function HeroVisualMobile() {
       </div>
 
       {/* 5 chips on the outer orbit — 72° apart, alternating standard / subtle */}
-      {MOBILE_CHIPS.map((chip) => (
+      {chips.map((chip) => (
         <OrbitChip key={chip.label} chip={chip} cy={170} />
       ))}
 
@@ -66,18 +70,22 @@ export function HeroVisualMobile() {
   );
 }
 
-const MOBILE_CHIPS: ChipDef[] = [
-  { label: "Next.js", radius: 95, duration: 80, delay: 0 },
-  { label: "Interfaces", radius: 95, duration: 80, delay: -16, subtle: true },
-  { label: "AI Tools", radius: 95, duration: 80, delay: -32 },
-  { label: "TypeScript", radius: 95, duration: 80, delay: -48, subtle: true },
-  { label: "Automation", radius: 95, duration: 80, delay: -64 },
-];
+function useMobileChips(): ChipDef[] {
+  const t = useTranslations("hero");
+  return [
+    { label: "Next.js", radius: 95, duration: 80, delay: 0 },
+    { label: t("chipInterfaces"), radius: 95, duration: 80, delay: -16, subtle: true },
+    { label: t("chipAiTools"), radius: 95, duration: 80, delay: -32 },
+    { label: "TypeScript", radius: 95, duration: 80, delay: -48, subtle: true },
+    { label: t("chipAutomation"), radius: 95, duration: 80, delay: -64 },
+  ];
+}
 
 /* ──────────────────────────────────────────────────────────────
    Desktop — full animated system
    ────────────────────────────────────────────────────────────── */
 export function HeroVisual() {
+  const chips = useDesktopChips();
   return (
     <div
       aria-hidden
@@ -113,7 +121,7 @@ export function HeroVisual() {
       </div>
 
       {/* Orbiting capability chips */}
-      {CHIPS.map((chip) => (
+      {chips.map((chip) => (
         <OrbitChip key={chip.label} chip={chip} />
       ))}
 
@@ -163,14 +171,17 @@ interface ChipDef {
   subtle?: boolean;
 }
 
-const CHIPS: ChipDef[] = [
-  { label: "TypeScript", radius: 100, duration: 90, delay: 0 },
-  { label: "Next.js", radius: 100, duration: 90, delay: -45 },
-  { label: "Interfaces", radius: 150, duration: 120, delay: 0, reverse: true },
-  { label: "Tooling", radius: 150, duration: 120, delay: -60, reverse: true },
-  { label: "AI Products", radius: 200, duration: 150, delay: 0 },
-  { label: "Automation", radius: 200, duration: 150, delay: -75 },
-];
+function useDesktopChips(): ChipDef[] {
+  const t = useTranslations("hero");
+  return [
+    { label: "TypeScript", radius: 100, duration: 90, delay: 0 },
+    { label: "Next.js", radius: 100, duration: 90, delay: -45 },
+    { label: t("chipInterfaces"), radius: 150, duration: 120, delay: 0, reverse: true },
+    { label: t("chipTooling"), radius: 150, duration: 120, delay: -60, reverse: true },
+    { label: t("chipAiProducts"), radius: 200, duration: 150, delay: 0 },
+    { label: t("chipAutomation"), radius: 200, duration: 150, delay: -75 },
+  ];
+}
 
 function OrbitChip({ chip, cy }: { chip: ChipDef; cy?: number }) {
   // Static offset-distance matching where the animation's negative delay would
@@ -227,13 +238,14 @@ function TerminalPanel() {
 }
 
 function DashboardPanel() {
+  const t = useTranslations("hero");
   return (
     <div
       className="animate-float-y glass ring-highlight absolute bottom-[8%] left-[4%] rounded-lg px-3.5 py-2.5 font-mono text-[10px] leading-tight shadow-[0_8px_24px_-10px_rgba(0,0,0,0.6)]"
       style={{ animationDuration: "7s", animationDelay: "-3.5s" }}
     >
       <div className="flex items-center justify-between gap-5 text-foreground">
-        <span>Active projects</span>
+        <span>{t("activeProjects")}</span>
         <span className="text-accent">04</span>
       </div>
       <div className="mt-1.5 flex items-center gap-2 text-muted">
@@ -252,13 +264,14 @@ function DashboardPanel() {
  * (chip max y ≈ 277px in a 340px container → ~21px clear gap to card top).
  */
 function MobileDashboardPanel() {
+  const t = useTranslations("hero");
   return (
     <div
-      className="animate-float-y glass ring-highlight absolute bottom-3 left-1/2 -translate-x-1/2 rounded-lg px-2.5 py-1.5 font-mono text-[10px] leading-tight shadow-[0_8px_24px_-10px_rgba(0,0,0,0.6)]"
+      className="animate-float-y glass ring-highlight absolute bottom-3 left-1/2 w-max max-w-[calc(100%-1rem)] -translate-x-1/2 rounded-lg px-2.5 py-1.5 font-mono text-[10px] leading-tight shadow-[0_8px_24px_-10px_rgba(0,0,0,0.6)]"
       style={{ animationDuration: "7s", animationDelay: "-3.5s" }}
     >
       <div className="flex items-center justify-between gap-4 text-foreground">
-        <span>Active projects</span>
+        <span className="whitespace-nowrap">{t("activeProjects")}</span>
         <span className="text-accent">04</span>
       </div>
       <div className="mt-1 flex items-center gap-1.5 text-muted">

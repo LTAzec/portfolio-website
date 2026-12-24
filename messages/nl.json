@@ -23,14 +23,32 @@
     "contextEyebrow": "Context",
     "contextHeading": "Waar dit leeft",
     "status": {
-      "live": "Live",
+      "live": "Online",
       "inProgress": "In ontwikkeling",
       "private": "Privé",
       "concept": "Concept"
-    }
+    },
+    "caseStudy": "Case",
+    "role": "Rol",
+    "year": "Jaar",
+    "stack": "Technologie",
+    "result": "Resultaat",
+    "outcome": "Resultaat",
+    "note": "Noot",
+    "internal": "Intern",
+    "internalPrivate": "Intern · Privé",
+    "liveInternal": "Online · Intern",
+    "internalProjects": "Interne projecten"
   },
   "hero": {
-    "eyebrow": "Digitale studio voor kleine bedrijven",
+    "eyebrow": "AZEC Digital · Digitale studio voor kleine bedrijven",
+    "headline": "Websites en automatisaties voor zelfstandigen in Turnhout",
+    "activeProjects": "Lopende projecten",
+    "chipInterfaces": "Interfaces",
+    "chipAiTools": "AI-tools",
+    "chipAutomation": "Automatisatie",
+    "chipTooling": "Tools",
+    "chipAiProducts": "AI-producten",
     "subtitle": "Ik bouw <accent>websites, automatisaties en tools op maat</accent> voor bedrijven in Turnhout en de Kempen. Om meer aanvragen te krijgen of minder werk met de hand te doen.",
     "getInTouch": "Vertel over je project",
     "est": "Sinds {year}",
@@ -102,18 +120,18 @@
     "ctaSubtitle": "Voor websites, automatisaties, AI en tools op maat. Stuur een kort bericht; bellen hoeft niet.",
     "ctaPrimary": "Vertel over je project",
     "ctaSecondary": "Bekijk alle projecten",
-    "metaTitle": "Websites, automatisaties en maatwerk in Turnhout",
-    "metaDescription": "AZEC Digital bouwt websites, automatisaties en tools op maat voor kleine bedrijven in Turnhout en de Kempen."
+    "metaTitle": "Website laten maken in Turnhout en de Kempen | AZEC Digital",
+    "metaDescription": "Ik bouw websites die je zelf kunt bijwerken, en automatiseer werk dat je nu met de hand doet. Voor zelfstandigen in Turnhout en de Kempen."
   },
   "projectsPage": {
-    "metaTitle": "Projecten: websites, automatisatie en tools",
-    "metaDescription": "Alle projecten van AZEC Digital — interne tooling, AI-producten, webervaringen en persoonlijke experimenten.",
+    "metaTitle": "Projecten: websites voor lokale bedrijven | AZEC Digital",
+    "metaDescription": "Websites voor lokale ondernemers en voorbeelden van automatisatie en tools op maat. Bekijk per project wat er gebouwd is en waarom.",
     "headerEyebrow": "Projecten",
-    "headerTitle": "Alle '{'projecten'}', end-to-end opgeleverd.",
+    "headerTitle": "Projecten: websites, automatisaties en tools op maat",
     "headerSubtitle": "Een volledig overzicht van het werk — interne tooling, AI-producten, marketingsites en persoonlijke experimenten. Elk project linkt naar een volledige case study.",
     "featured": "Uitgelicht",
     "otherWork": "Ander werk",
-    "entries": "{count} items",
+    "entries": "{count} projecten",
     "ctaEyebrow": "Open voor werk",
     "ctaTitle": "Een project dat bij de studio past? '{'Laten we praten.'}'",
     "ctaSubtitle": "De studio neemt een klein aantal projecten per jaar aan. Stuur een briefing door, dan kijken we of het een goede match is.",
@@ -121,14 +139,15 @@
     "ctaSecondary": "Meer over de studio"
   },
   "contactPage": {
-    "metaTitle": "Contact over je website of automatisatie",
-    "metaDescription": "Vertel AZEC Digital waar je op vastloopt. Voor websites, automatisaties, AI en tools op maat.",
+    "metaTitle": "Contact over je website of automatisatie | AZEC Digital",
+    "metaDescription": "Beschrijf in een paar zinnen waar je op vastloopt: je website, terugkerend werk of een idee voor een tool. Je hoeft nog niet te weten wat de oplossing is.",
     "headerEyebrow": "Contact",
     "headerTitle": "Vertel me waar je '{'op vastloopt.'}'",
     "headerSubtitle": "Een website die beter kan, werk dat je te vaak met de hand doet of een idee voor AI? Beschrijf het in een paar zinnen. Je hoeft nog niet te weten wat de oplossing is.",
     "status": "Rechtstreeks contact",
     "availability": "Ik ben Yannis, de maker achter AZEC Digital. Stuur me gerust meteen een mail als je liever geen formulier invult.",
     "basedIn": "Gevestigd in",
+    "location": "België",
     "remote": "Ook op afstand",
     "footerNote": "Een eerste vraag mag kort zijn.",
     "est": "Sinds {year}",
@@ -176,8 +195,10 @@
     }
   },
   "aboutPage": {
-    "metaTitle": "Over Yannis Bertels",
+    "metaTitle": "Over Yannis Bertels, ontwikkelaar in Turnhout | AZEC Digital",
     "heroEyebrow": "Over",
+    "heroTitle": "Yannis Bertels, ontwikkelaar achter AZEC Digital",
+    "availability": "België · Beschikbaar voor nieuwe projecten",
     "heroIntro": "Softwareontwikkelaar uit Turnhout. Naast mijn werk bij KSE bouw ik met AZEC Digital websites, automatisaties en tools voor bedrijven.",
     "profileEyebrow": "Profiel",
     "profileTitle": "Software die past bij hoe je werkt.",
@@ -201,6 +222,6 @@
     "ctaSubtitle": "Vertel me waar je aan denkt. Dan bekijken we samen wat je nodig hebt.",
     "ctaPrimary": "Neem contact op",
     "ctaSecondary": "Bekijk projecten",
-    "metaDescription": "Leer Yannis Bertels kennen, softwareontwikkelaar achter AZEC Digital in Turnhout en Software Engineer Industrial Automation & AI bij KSE."
+    "metaDescription": "Ik ben Yannis Bertels, de ontwikkelaar achter AZEC Digital in Turnhout. Je werkt rechtstreeks met mij, van het eerste gesprek tot de oplevering."
   }
 }
