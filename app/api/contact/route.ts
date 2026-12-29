@@ -101,7 +101,7 @@ export async function POST(req: Request) {
       },
       body: JSON.stringify({
         from: "AZEC Digital <contact@azecdigital.com>",
-        to: ["yannisbertels@gmail.com"],
+        to: ["info.azecdigital@gmail.com"],
         reply_to: email,
         subject: "AZEC websiteaanvraag: " + category,
         text: ["Onderwerp: " + category, "Naam: " + name, "E-mail: " + email,

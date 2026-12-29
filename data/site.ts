@@ -9,7 +9,7 @@ export const site = {
   tagline: "AZEC Digital",
   description:
     "A portfolio of digital products, interfaces, tooling and AI-driven experiments — built with clarity, usability and clean execution.",
-  email: "yannisbertels@gmail.com",
+  email: "info.azecdigital@gmail.com",
   availability: "Available for new projects",
   founded: 2025,
   url: "https://azecdigital.com",
