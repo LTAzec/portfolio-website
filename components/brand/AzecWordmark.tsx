@@ -1,3 +1,5 @@
+import { AZEC_LOCKUP_VIEWBOX_WIDTH } from "./azec-lockup-geometry";
+
 interface AzecWordmarkProps {
   className?: string;
   /** Override the accent for the middle E-bar. Defaults to the AZEC blue. */
@@ -11,6 +13,9 @@ interface AzecWordmarkProps {
  * controlled by stroke colour (via `currentColor`, so `text-foreground` /
  * `text-paper` work), and a single deliberate accent on the middle E-bar.
  *
+ * The viewBox is trimmed to the lockup width so the empty right side no
+ * longer shifts the mark off-centre. Letterforms are unchanged.
+ *
  * Size by setting `className` (e.g. `h-6 w-auto`).
  */
 export function AzecWordmark({
@@ -21,7 +26,7 @@ export function AzecWordmark({
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 200 48"
+      viewBox={`0 0 ${AZEC_LOCKUP_VIEWBOX_WIDTH} 48`}
       fill="none"
       stroke="currentColor"
       strokeWidth="2.4"

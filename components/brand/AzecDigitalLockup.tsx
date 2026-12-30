@@ -1,3 +1,15 @@
+import {
+  AZEC_DIGITAL_FONT_FAMILY,
+  AZEC_DIGITAL_FONT_SIZE,
+  AZEC_DIGITAL_LETTER_SPACING,
+  AZEC_DIGITAL_X,
+  AZEC_HAIRLINE_LEFT_X1,
+  AZEC_HAIRLINE_LEFT_X2,
+  AZEC_HAIRLINE_RIGHT_X1,
+  AZEC_HAIRLINE_RIGHT_X2,
+  AZEC_LOCKUP_VIEWBOX_WIDTH,
+} from "./azec-lockup-geometry";
+
 interface AzecDigitalLockupProps {
   className?: string;
   /** Override the accent for the E-bar and DIGITAL fill. Defaults to AZEC blue. */
@@ -11,14 +23,15 @@ interface AzecDigitalLockupProps {
  * Matches the brand asset (azec-full-*.svg):
  *   - AZEC wordmark in geometric strokes (currentColor)
  *   - Middle E-bar in the AZEC blue (`#2D7BFF`)
- *   - Two hairline rules flanking DIGITAL
- *   - DIGITAL in spaced mono-feel smallcaps, blue, slightly softened
+ *   - Two hairline rules flanking DIGITAL, aligned to the outer A and C
+ *   - DIGITAL in spaced smallcaps, blue, slightly softened
  *
- * The viewBox is 200x56 (vs the asset's 200x90) — the wordmark coords
+ * The viewBox is 172x56 (vs the asset's 172x90) — the wordmark coords
  * are kept identical, only the vertical distance between wordmark and
  * DIGITAL is compressed so the lockup stays legible at small heights
- * (h-9 / h-10 — ~36–40px tall, ~128–143px wide). Visual proportions
- * of the individual letterforms are unchanged.
+ * (h-9 / h-10 — ~36–40px tall). Visual proportions of the individual
+ * letterforms are unchanged. Width is trimmed so the letters keep the
+ * same rendered size as the previous 200-wide box.
  *
  * Use `text-foreground` on the parent for the white-on-dark variant.
  */
@@ -30,7 +43,7 @@ export function AzecDigitalLockup({
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 200 56"
+      viewBox={`0 0 ${AZEC_LOCKUP_VIEWBOX_WIDTH} 56`}
       fill="none"
       role="img"
       aria-label={label}
@@ -49,31 +62,31 @@ export function AzecDigitalLockup({
 
       {/* DIGITAL row — hairlines flanking spaced smallcaps */}
       <line
-        x1="6"
+        x1={AZEC_HAIRLINE_LEFT_X1}
         y1="50"
-        x2="60"
+        x2={AZEC_HAIRLINE_LEFT_X2}
         y2="50"
         stroke="currentColor"
         strokeWidth="1"
         opacity="0.7"
       />
       <text
-        x="100"
+        x={AZEC_DIGITAL_X}
         y="54"
         textAnchor="middle"
         fill={accent}
         opacity="0.85"
-        fontFamily="Inter, system-ui, sans-serif"
-        fontSize="11"
-        letterSpacing="3.5"
+        fontFamily={AZEC_DIGITAL_FONT_FAMILY}
+        fontSize={AZEC_DIGITAL_FONT_SIZE}
+        letterSpacing={AZEC_DIGITAL_LETTER_SPACING}
         fontWeight="500"
       >
         DIGITAL
       </text>
       <line
-        x1="140"
+        x1={AZEC_HAIRLINE_RIGHT_X1}
         y1="50"
-        x2="194"
+        x2={AZEC_HAIRLINE_RIGHT_X2}
         y2="50"
         stroke="currentColor"
         strokeWidth="1"
