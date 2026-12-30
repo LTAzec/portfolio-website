@@ -27,7 +27,7 @@ export function BackgroundGlow() {
       <div className="mask-fade-edges absolute inset-0 flex items-center justify-center">
         <AzecWordmark
           label=""
-          className="h-auto w-[140%] max-w-none text-foreground opacity-[0.022]"
+          className="h-auto w-[120.4%] max-w-none text-foreground opacity-[0.022]"
         />
       </div>
 
